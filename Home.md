@@ -1,3 +1,3 @@
-Welcome to the labwc wiki!
+<h1>labwc</h1>
 
-[Roadmap](Roadmap.md)
+[Roadmap](Roadmap)

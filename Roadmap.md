@@ -17,7 +17,6 @@ Reference: [http://openbox.org/wiki/Help:Themes](http://openbox.org/wiki/Help:Th
 - [ ] 6.1.13 menu.overlap.y
 - [ ] 6.1.14 menu.overlap
 
-
 - [ ] 6.2.1 window.active.border.color
 - [ ] 6.2.2 window.active.title.separator.color
 - [ ] 6.2.3 window.inactive.border.color
@@ -47,59 +46,59 @@ Reference: [http://openbox.org/wiki/Help:Themes](http://openbox.org/wiki/Help:Th
 - [ ] 6.3.17 window.inactive.button.toggled.hover.image.color
 - [ ] 6.3.18 window.inactive.button.toggled.image.color
 
-- [ ] 6.4.1 window.active.title.bg
+- [x] 6.4.1 window.active.title.bg
 - [ ] 6.4.2 window.active.label.bg
-- [ ] 6.4.3 window.active.handle.bg
+- [x] 6.4.3 window.active.handle.bg
 - [ ] 6.4.4 window.active.grip.bg
 
-- [ ] 6.5.1 window.inactive.title.bg
+- [x] 6.5.1 window.inactive.title.bg
 - [ ] 6.5.2 window.inactive.label.bg
 - [ ] 6.5.3 window.inactive.handle.bg
 - [ ] 6.5.4 window.inactive.grip.bg
 
-6.6.1 window.active.button.unpressed.bg
-6.6.2 window.active.button.pressed.bg
-6.6.3 window.active.button.hover.bg
-6.6.4 window.active.button.disabled.bg
-6.6.5 window.active.button.toggled.unpressed.bg
-6.6.6 window.active.button.toggled.pressed.bg
-6.6.7 window.active.button.toggled.hover.bg
-6.6.8 window.active.button.toggled.bg
+- [ ] 6.6.1 window.active.button.unpressed.bg
+- [ ] 6.6.2 window.active.button.pressed.bg
+- [ ] 6.6.3 window.active.button.hover.bg
+- [ ] 6.6.4 window.active.button.disabled.bg
+- [ ] 6.6.5 window.active.button.toggled.unpressed.bg
+- [ ] 6.6.6 window.active.button.toggled.pressed.bg
+- [ ] 6.6.7 window.active.button.toggled.hover.bg
+- [ ] 6.6.8 window.active.button.toggled.bg
 
-6.7.1 window.inactive.button.unpressed.bg
-6.7.2 window.inactive.button.pressed.bg
-6.7.3 window.inactive.button.hover.bg
-6.7.4 window.inactive.button.disabled.bg
-6.7.5 window.inactive.button.toggled.unpressed.bg
-6.7.6 window.inactive.button.toggled.pressed.bg
-6.7.7 window.inactive.button.toggled.hover.bg
-6.7.8 window.inactive.button.toggled.bg
+- [ ] 6.7.1 window.inactive.button.unpressed.bg
+- [ ] 6.7.2 window.inactive.button.pressed.bg
+- [ ] 6.7.3 window.inactive.button.hover.bg
+- [ ] 6.7.4 window.inactive.button.disabled.bg
+- [ ] 6.7.5 window.inactive.button.toggled.unpressed.bg
+- [ ] 6.7.6 window.inactive.button.toggled.pressed.bg
+- [ ] 6.7.7 window.inactive.button.toggled.hover.bg
+- [ ] 6.7.8 window.inactive.button.toggled.bg
 
-6.8.1 menu.title.text.color
-6.8.2 menu.items.text.color
-6.8.3 menu.items.disabled.text.color
-6.8.4 menu.items.active.text.color
-6.8.5 menu.items.active.disabled.text.color
-6.8.6 menu.separator.color
+- [ ] 6.8.1 menu.title.text.color
+- [ ] 6.8.2 menu.items.text.color
+- [ ] 6.8.3 menu.items.disabled.text.color
+- [ ] 6.8.4 menu.items.active.text.color
+- [ ] 6.8.5 menu.items.active.disabled.text.color
+- [ ] 6.8.6 menu.separator.color
 
-6.9.1 menu.items.bg
-6.9.2 menu.items.active.bg
-6.9.3 menu.title.bg
+- [ ] 6.9.1 menu.items.bg
+- [ ] 6.9.2 menu.items.active.bg
+- [ ] 6.9.3 menu.title.bg
 
-6.10.1 osd.bg
-6.10.2 osd.label.bg
-6.10.3 osd.hilight.bg
-6.10.4 osd.unhilight.bg
+- [ ] 6.10.1 osd.bg
+- [ ] 6.10.2 osd.label.bg
+- [ ] 6.10.3 osd.hilight.bg
+- [ ] 6.10.4 osd.unhilight.bg
 
-6.11.1 osd.label.text.color
-6.11.2 osd.hilight.bg.color
-6.11.3 osd.unhilight.bg.color
+- [ ] 6.11.1 osd.label.text.color
+- [ ] 6.11.2 osd.hilight.bg.color
+- [ ] 6.11.3 osd.unhilight.bg.color
 
-6.12.1 window.label.text.justify
-6.12.2 menu.title.text.justify
+- [ ] 6.12.1 window.label.text.justify
+- [ ] 6.12.2 menu.title.text.justify
 
-6.13.1 window.active.label.text.font
-6.13.2 window.inactive.label.text.font
-6.13.3 menu.items.font
-6.13.4 menu.title.text.font
-6.13.5 osd.label.text.font
+- [ ] 6.13.1 window.active.label.text.font
+- [ ] 6.13.2 window.inactive.label.text.font
+- [ ] 6.13.3 menu.items.font
+- [ ] 6.13.4 menu.title.text.font
+- [ ] 6.13.5 osd.label.text.font
