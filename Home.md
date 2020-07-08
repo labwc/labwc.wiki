@@ -3,5 +3,6 @@
 [Roadmap](Roadmap)
 [Build](Build)
 
-<img src="images/scrot1.png" \>
+![images/scrot1.png][scrot1]
+
 
