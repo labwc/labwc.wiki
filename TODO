@@ -1,20 +1,16 @@
-- Set title height based on pango font extents
-- Move BUG_ON to util.h
+- title height: include padding
 - Replace fprintf()s with some log functions
-- Don't show deco on xdg-shell that don't want to relinquish
-  Check GTK2, GTK3, Qt5 to make sure deco is consistent.
-  Consider setting bool has_deco per view.
 - Init libinput to support trackpac tapping
 - Call xbm_load() from theme_read();
 - xbm_create_pixmap_builtin(): remove hardcoded 6x6
 - theme-dir: support colon separated XDG_* variables
 - Remove 'margin' in deco.c - needs to be separate x/y margins
 - move xbm_read_file() to grab-file.c
-- Refactor header files... getting a bit messy
-	- Rename function names in tokenize.c and parse.c
+- Rename function names in tokenize.c and parse.c
 - Remove hard-coded padding + size variables for DECO_ICON_CLOSE
 - Use color for buttons
 - Remove hard-coded labwc.h variables
 - Create `view_impl` starting with .configure
 - support <theme><titleLayout>NLIMC</titleLayout></theme>
+- Consider setting bool has_deco per view.
 - `ack TODO` and complete all
