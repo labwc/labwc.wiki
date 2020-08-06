@@ -1,16 +1,23 @@
-- title height: include padding
-- Replace fprintf()s with some log functions
-- Init libinput to support trackpac tapping
+# Tidy up
+
 - Call xbm_load() from theme_read();
 - xbm_create_pixmap_builtin(): remove hardcoded 6x6
 - theme-dir: support colon separated XDG_* variables
+
+- Replace fprintf()s with some log functions
 - Remove 'margin' in deco.c - needs to be separate x/y margins
-- move xbm_read_file() to grab-file.c
-- Rename function names in tokenize.c and parse.c
-- Remove hard-coded padding + size variables for DECO_ICON_CLOSE
-- Use color for buttons
 - Remove hard-coded labwc.h variables
 - Create `view_impl` starting with .configure
-- support <theme><titleLayout>NLIMC</titleLayout></theme>
-- Consider setting bool has_deco per view.
 - `ack TODO` and complete all
+
+# New features
+
+- Init libinput to support trackpac tapping
+- support <theme><titleLayout>NLIMC</titleLayout></theme>
+
+# theme options to add next:
+
+- border.width (deco.c currently uses hardcoded constant)
+- padding.height (does this affect title_height?)
+- Button colors
+
