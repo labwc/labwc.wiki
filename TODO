@@ -1,9 +1,7 @@
 # Tidy up
 
-- Call xbm_load() from theme_read();
+- Fix memory leak in t1000...
 - xbm_create_pixmap_builtin(): remove hardcoded 6x6
-- theme-dir: support colon separated XDG_* variables
-
 - Replace fprintf()s with some log functions
 - Remove 'margin' in deco.c - needs to be separate x/y margins
 - Remove hard-coded labwc.h variables
