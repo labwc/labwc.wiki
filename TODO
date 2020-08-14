@@ -1,21 +1,17 @@
 # Tidy up
 
-- Fix memory leak in t1000...
-- xbm_create_pixmap_builtin(): remove hardcoded 6x6
-- Replace fprintf()s with some log functions
 - Remove 'margin' in deco.c - needs to be separate x/y margins
-- Remove hard-coded labwc.h variables
 - Create `view_impl` starting with .configure
-- `ack TODO` and complete all
+- view.c: /* TODO */
 
 # New features
 
-- Init libinput to support trackpac tapping
+- Init libinput to support trackpad tapping
 - support <theme><titleLayout>NLIMC</titleLayout></theme>
 
 # theme options to add next:
 
 - border.width (deco.c currently uses hardcoded constant)
 - padding.height (does this affect title_height?)
-- Button colors
+- button colors
 
