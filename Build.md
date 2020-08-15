@@ -1,7 +1,7 @@
 Instructions on how to compile labwc.
 
-[Arch Linux](Build#arch-linux)
-[Debian](Build#debian)
+- [Arch Linux](Build#arch-linux)
+- [Debian](Build#debian)
 
 
 # Arch Linux
