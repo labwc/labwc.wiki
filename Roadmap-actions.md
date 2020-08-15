@@ -17,6 +17,6 @@ Reference: [http://openbox.org/wiki/Help:Actions](http://openbox.org/wiki/Help:A
 - [ ] `4.13 Restart`
 - [x] `4.14 Exit`
 - [ ] `4.15 SessionLogout`
-- [x] `4.16 Debug`
+- [ ] `4.16 Debug`
 - [ ] `5 Window Actions`
 
