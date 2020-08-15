@@ -1,6 +1,6 @@
 # Arch Linux
 
-    sudo pacman -S wlroots
+    sudo pacman -S meson wlroots cairo pango libxml2 glib2
     git clone https://github.com/johanmalm/labwc
     cd labwc
     meson build
@@ -8,29 +8,25 @@
 
 # Debian
 
-Install wlroots dependencies according to either of these:
+Install the wlroots dependencies according the [sway wiki](https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation#install-wlroots)
 
-[https://salsa.debian.org/swaywm-team/wlroots/-/blob/debian/sid/debian/control](https://salsa.debian.org/swaywm-team/wlroots/-/blob/debian/sid/debian/control)
-
-[https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation#install-wlroots](https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation#install-wlroots)
+Then, follow these steps:
 
 ```
-sudo apt install xwayland libcairo2-dev libpango1.0-dev libxml2-dev \
-libglib2.0-dev
+sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
 
-# Debian Buster has an old version of meson, so we use pip3
-
+# If you're on Buster, you'll need to get a later version of meson
 pip3 install --home meson
 
 git clone https://github.com/johanmalm/labwc
 cd labwc
 git clone https://github.com/swaywm/wlroots subprojects/wlroots
 
-# wlroots 0.10.0 is the last version which runs with Wayland 0.16
-# (which is what Buster runs)
-
+# If running buster, you need to checkout wlroots version 0.10.0 as this is
+# the last version which uses Wayland 0.16 (which is what you get on Buster)
 cd subprojects/wlroots && git checkout 0.10.0 && cd ../..
 
 meson build
 ninja -C build
 ```
+
