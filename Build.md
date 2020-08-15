@@ -10,10 +10,13 @@
 
 Install wlroots dependencies according to either of these:
 
-[https://salsa.debian.org/swaywm-team/wlroots/-/blob/debian/sid/debian/controlhttps://salsa.debian.org/swaywm-team/wlroots/-/blob/debian/sid/debian/control](https://salsa.debian.org/swaywm-team/wlroots/-/blob/debian/sid/debian/control)
+[https://salsa.debian.org/swaywm-team/wlroots/-/blob/debian/sid/debian/control](https://salsa.debian.org/swaywm-team/wlroots/-/blob/debian/sid/debian/control)
+
+[https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation#install-wlroots](https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation#install-wlroots)
 
 ```
-sudo apt install xwayland
+sudo apt install xwayland libcairo2-dev libpango1.0-dev libxml2-dev \
+libglib2.0-dev
 
 # Debian Buster has an old version of meson, so we use pip3
 
