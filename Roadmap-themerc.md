@@ -29,7 +29,7 @@ Reference: [http://openbox.org/wiki/Help:Themes](http://openbox.org/wiki/Help:Th
 
 - [ ] 6.3.1 window.active.label.text.color
 - [ ] 6.3.2 window.inactive.label.text.color
-- [ ] 6.3.3 window.active.button.unpressed.image.color
+- [x] 6.3.3 window.active.button.unpressed.image.color
 - [ ] 6.3.4 window.active.button.pressed.image.color
 - [ ] 6.3.5 window.active.button.disabled.image.color
 - [ ] 6.3.6 window.active.button.hover.image.color
@@ -37,7 +37,7 @@ Reference: [http://openbox.org/wiki/Help:Themes](http://openbox.org/wiki/Help:Th
 - [ ] 6.3.8 window.active.button.toggled.pressed.image.color
 - [ ] 6.3.9 window.active.button.toggled.hover.image.color
 - [ ] 6.3.10 window.active.button.toggled.image.color
-- [ ] 6.3.11 window.inactive.button.unpressed.image.color
+- [x] 6.3.11 window.inactive.button.unpressed.image.color
 - [ ] 6.3.12 window.inactive.button.pressed.image.color
 - [ ] 6.3.13 window.inactive.button.disabled.image.color
 - [ ] 6.3.14 window.inactive.button.hover.image.color
