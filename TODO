@@ -1,8 +1,7 @@
 # Tidy up
 
-- Move xbm/ to ..
-- Create theme/builtin.c
 - Split labwc.5.md into -theme -config -actions
+- Create theme/builtin.c
 - Remove 'margin' in deco.c - needs to be separate x/y margins
 - Create `view_impl` starting with .configure
 
@@ -18,7 +17,6 @@
 # Core compositor
 
 - libinput settings incl. trackpad tapping support
-- Handle commit signals (in map and unmap)
 - Make use of rootston/render.c: output_box = wlr_output_layout_get_box(layout, output)
 - Handle xcb better (look at sway's xwayland.c)
 
