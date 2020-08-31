@@ -1,20 +1,23 @@
 # Tidy up
 
+- Move xbm/ to ..
+- Create theme/builtin.c
+- Split labwc.5.md into -theme -config -actions
 - Remove 'margin' in deco.c - needs to be separate x/y margins
 - Create `view_impl` starting with .configure
 
-# New features
+# Config
 
-- Init libinput to support trackpad tapping
+
+# Theme engine
+
 - support <theme><titleLayout>NLIMC</titleLayout></theme>
-
-# theme options to add next:
-
 - border.width (deco.c currently uses hardcoded constant)
 - padding.height (does this affect title_height?)
 
-# wlroots interface
+# Core compositor
 
+- libinput settings incl. trackpad tapping support
 - Handle commit signals (in map and unmap)
 - Make use of rootston/render.c: output_box = wlr_output_layout_get_box(layout, output)
 - Handle xcb better (look at sway's xwayland.c)
