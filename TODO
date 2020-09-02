@@ -1,9 +1,7 @@
 # Tidy up
 
-- Split labwc.5.md into -theme -config -actions
 - Create theme/builtin.c
 - Remove 'margin' in deco.c - needs to be separate x/y margins
-- Create `view_impl` starting with .configure
 
 # Config
 
