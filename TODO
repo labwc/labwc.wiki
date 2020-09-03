@@ -1,10 +1,15 @@
 # Tidy up
 
+- Rename xwl+xdg functions:
+	prepend with _handle those functions that deal with signals
+	add init_ function to hide more function from header file
+- Sort out button actions
+- Draw better alt-tab rectangle
+- Add window title
 - Create theme/builtin.c
 - Remove 'margin' in deco.c - needs to be separate x/y margins
 
 # Config
-
 
 # Theme engine
 
