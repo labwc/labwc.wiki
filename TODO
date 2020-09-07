@@ -1,13 +1,26 @@
 # Tidy up
 
-- Rename xwl+xdg functions:
-	prepend with _handle those functions that deal with signals
-	add init_ function to hide more function from header file
 - Sort out button actions
+	- Re-implement 'iconify' with view->minimized
+- Implement a struct xdg_toplevel_view
+- Rename xwl+xdg functions:
+	add _init function to hide more function from header file
+- Only use wlr_xdg_surface_get_geometry() in .map and .commit
 - Draw better alt-tab rectangle
+- Create desktop.c
+	- desktop-view-at.c
+	- desktop-view-next.c (desktop-cycle-view.c???)
+	- desktop-position-view.c
 - Add window title
 - Create theme/builtin.c
 - Remove 'margin' in deco.c - needs to be separate x/y margins
+- Change CSD to 'xdg_shell_server_side_decoration'
+- Refactor files:
+	- xdg-toplevel-view.c
+	- xdg-popup-view.c
+	- xdg-decoration.c
+	- xwayland-view.c
+	- xwayland-unmanaged.c
 
 # Config
 
