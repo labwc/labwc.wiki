@@ -1,6 +1,7 @@
 # Tidy up
 
-- Draw better alt-tab rectangle
+- Give better info/warn messages before reading rc.xml
+- Add margin_{top,bottom,left,right} to view struct to simplify the above
 - Add window title
 - Create theme/builtin.c
 - Change CSD to 'xdg_shell_server_side_decoration'
