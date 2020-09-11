@@ -1,5 +1,9 @@
 # Tidy up
 
+- Create desktop_focus_next_view() based on focus_view and next_view.
+	- Can't minimize last window - fix
+- Add desktop_init() with a static struct server *server and wl_list_init()
+- Button click only works on actual icon - cover bigger area
 - Give better info/warn messages before reading rc.xml
 - Add margin_{top,bottom,left,right} to view struct to simplify the above
 - Add window title
@@ -10,17 +14,8 @@
 - Rename xwl+xdg functions:
 	add _init function to hide more function from header file
 - Only use wlr_xdg_surface_get_geometry() in .map and .commit
-- Create desktop.c
-	- desktop-view-at.c
-	- desktop-view-next.c (desktop-cycle-view.c???)
-	- desktop-position-view.c
 - Remove 'margin' in deco.c - needs to be separate x/y margins
-- Refactor files:
-	- xdg-toplevel-view.c
-	- xdg-popup-view.c
-	- xdg-decoration.c
-	- xwayland-view.c
-	- xwayland-unmanaged.c
+- Create xdg-decoration.c
 
 # Config
 
