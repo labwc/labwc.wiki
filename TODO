@@ -1,19 +1,18 @@
 # Tidy up
 
+- Split out {xdg.c,xwayland.c} 'ensure-we-are-inside-screen'
+- Create render.c
 - Create desktop_focus_next_view() based on focus_view and next_view.
 	- Can't minimize last window - fix
 - Add desktop_init() with a static struct server *server and wl_list_init()
-- Button click only works on actual icon - cover bigger area
-- Give better info/warn messages before reading rc.xml
-- Add margin_{top,bottom,left,right} to view struct to simplify the above
+- Buttons
+	- click only works on actual icon - cover bigger area
+	- carry out action on released rather than pressed
 - Add window title
-- Create theme/builtin.c
-- Change CSD to 'xdg_shell_server_side_decoration'
 - Support maximize
 - Implement a struct xdg_toplevel_view
 - Rename xwl+xdg functions:
 	add _init function to hide more function from header file
-- Only use wlr_xdg_surface_get_geometry() in .map and .commit
 - Remove 'margin' in deco.c - needs to be separate x/y margins
 - Create xdg-decoration.c
 
