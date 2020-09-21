@@ -1,32 +1,21 @@
 # Tidy up
 
-- Split out {xdg.c,xwayland.c} 'ensure-we-are-inside-screen'
-- Create render.c
-- Create desktop_focus_next_view() based on focus_view and next_view.
-	- Can't minimize last window - fix
-- Add desktop_init() with a static struct server *server and wl_list_init()
-- Buttons
-	- click only works on actual icon - cover bigger area
-	- carry out action on released rather than pressed
-- Add window title
-- Support maximize
+- Button action on release rather than press
 - Implement a struct xdg_toplevel_view
-- Rename xwl+xdg functions:
-	add _init function to hide more function from header file
-- Remove 'margin' in deco.c - needs to be separate x/y margins
-- Create xdg-decoration.c
-
-# Config
+- Add xwayland and xdg-shell init function to simplify header file
+- Implement render_iterator
+- xdg-shell: only position if istopmost() [e.g. mousepad 'about' box should centre on its parent]
+- Make decoration object-orientated to simplify code in output.c / render.c
 
 # Theme engine
 
+- button background colors from themerc (instead of the hard-coded red on hover)
 - support <theme><titleLayout>NLIMC</titleLayout></theme>
 - border.width (deco.c currently uses hardcoded constant)
-- padding.height (does this affect title_height?)
+- padding.height (affects title_height?)
 
 # Core compositor
 
 - libinput settings incl. trackpad tapping support
-- Make use of rootston/render.c: output_box = wlr_output_layout_get_box(layout, output)
-- Handle xcb better (look at sway's xwayland.c)
-
+- Use wlr_output_layout_get_box(layout, output) (see rootston/render.c)
+- Handle xcb better (see sway/sway/desktop/xwayland.c)
