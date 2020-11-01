@@ -2,20 +2,22 @@ Reference: [http://openbox.org/wiki/Help:Themes](http://openbox.org/wiki/Help:Th
 
 # Theme Specification
 
-- [ ] 6.1.1 border.width
-- [ ] 6.1.2 menu.border.width
-- [ ] 6.1.3 menu.separator.width
-- [ ] 6.1.4 menu.separator.padding.width
-- [ ] 6.1.5 menu.separator.padding.height
-- [ ] 6.1.6 osd.border.width
-- [ ] 6.1.7 window.client.padding.width
-- [ ] 6.1.8 window.client.padding.height
-- [ ] 6.1.9 window.handle.width
-- [ ] 6.1.10 padding.width
-- [ ] 6.1.11 padding.height
-- [ ] 6.1.12 menu.overlap.x
-- [ ] 6.1.13 menu.overlap.y
-- [ ] 6.1.14 menu.overlap
+Status | Reference | Name
+------ | --------- | ----
+soon   | 6.1.1     | border.width
+       | 6.1.2     | menu.border.width
+       | 6.1.3     | menu.separator.width
+       | 6.1.4     | menu.separator.padding.width
+       | 6.1.5     | menu.separator.padding.height
+       | 6.1.6     | osd.border.width
+       | 6.1.7     | window.client.padding.width
+       | 6.1.8     | window.client.padding.height
+       | 6.1.9     | window.handle.width
+       | 6.1.10    | padding.width
+       | 6.1.11    | padding.height
+       | 6.1.12    | menu.overlap.x
+       | 6.1.13    | menu.overlap.y
+       | 6.1.14    | menu.overlap
 
 - [ ] 6.2.1 window.active.border.color
 - [ ] 6.2.2 window.active.title.separator.color
