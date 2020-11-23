@@ -6,9 +6,9 @@
 
 <h3>Scope</h3>
 
-- [progress](Roadmap-progress)
-- [theme specification](Roadmap-theme-specification)
-- [configuration](Roadmap-configuration)
-- [actions](Roadmap-actions)
+- [progress](Scope-progress)
+- [theme specification](Scope-theme-specification)
+- [configuration](Scope-configuration)
+- [actions](Scope-actions)
 
 
