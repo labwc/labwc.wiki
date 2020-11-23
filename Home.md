@@ -6,7 +6,7 @@
 
 <h3>Scope</h3>
 
-- [progress](Roadmap-progress.md)
+- [progress](Roadmap-progress)
 - [theme specification](Roadmap-theme-specification)
 - [configuration](Roadmap-configuration)
 - [actions](Roadmap-actions)
