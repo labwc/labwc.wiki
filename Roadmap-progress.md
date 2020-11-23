@@ -1,4 +1,4 @@
-# Scope coverage
+<h1>Scope coverage</h1>
 
 | What               | total             | in scope            | % complete    |
 | ------------------ | ----------------- | ------------------- | ------------- |
