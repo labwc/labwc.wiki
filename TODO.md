@@ -3,7 +3,7 @@
 - menu: handle some basic key events
 - menu: parse menu.xml
 - implement wlr-output-management support
-- xdg-shell: if !istopmost(), centre on parent (also check wio's pid approach)
+- xdg-shell: if !istopmost(), centre on parent
 - Move `set_activated()` to `view_impl`
 - Move `begin_interactive()` to action.c
 - Convert man-pages to scdoc
@@ -17,7 +17,6 @@
 - Refactor output.c - create list of decoration items rather than recalculating them in output.c
 - Support 'maximize' and add `desktop_arrange_views()` to support `output->usable` area (see by layers.c)
 - seat: unfocus popups when changing focus
-- seat: focus topmost view when layer unfocused
 
 # Later
 
