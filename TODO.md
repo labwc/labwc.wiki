@@ -4,19 +4,17 @@
 - menu: parse menu.xml
 - implement wlr-output-management support
 - xdg-shell: if !istopmost(), centre on parent
-- Move `set_activated()` to `view_impl`
 - Move `begin_interactive()` to action.c
 - Convert man-pages to scdoc
 - Tidy up osd.c
-- Get rid of `view_geometry()` and `view_get_surface_geometry()`
 - Add `theme_dir_reset()` option to save reloading for every icon
 - Reload icons on SIGHUP
-- Make xwayland optional at build
 - Add xwayland and xdg-shell init function to simplify header file
 - Button action on release rather than press
 - Refactor output.c - create list of decoration items rather than recalculating them in output.c
 - Support 'maximize' and add `desktop_arrange_views()` to support `output->usable` area (see by layers.c)
 - seat: unfocus popups when changing focus
+- show window title
 
 # Later
 
