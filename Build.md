@@ -2,6 +2,7 @@ Instructions on how to compile labwc.
 
 - [Arch Linux](Build#arch-linux)
 - [Debian](Build#debian)
+- [Ubuntu](Build#ubuntu)
 
 
 # Arch Linux
@@ -21,17 +22,28 @@ Then, follow these steps:
 ```
 sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
 
-# If you're on Buster, you'll need to get a later version of meson
-pip3 install --home meson
+# If you're on Buster, you'll need to get a later version of meson, wayland
+# and wayland-protocols
 
 git clone https://github.com/johanmalm/labwc
 cd labwc
 git clone https://github.com/swaywm/wlroots subprojects/wlroots
+cd subprojects/wlroots && git checkout 0.12.0 && cd ../..
+meson build
+ninja -C build
+```
 
-# If running buster, you need to checkout wlroots version 0.10.0 as this is
-# the last version which uses Wayland 0.16 (which is what you get on Buster)
-cd subprojects/wlroots && git checkout 0.10.0 && cd ../..
+# Ubuntu
 
+Install the same dependencies as for Debian.
+
+The following works on Ubuntu 20.04
+
+```
+git clone https://github.com/johanmalm/labwc
+cd labwc
+git clone https://github.com/swaywm/wlroots subprojects/wlroots
+cd subprojects/wlroots && git checkout 0.12.0 && cd ../..
 meson build
 ninja -C build
 ```
