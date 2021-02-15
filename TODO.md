@@ -1,5 +1,15 @@
 # Roadmap to 0.1.0
 
+- Consider where view co-ordinates are made output local (probably not in
+  `render_rect()`). Consider introducing `output->lx` and `output->ly`
+- Should we consider `popup.new_surface`?
+  Popup damage doesn't seem to work quite right
+- Put `output*` and `render*` functions next to each other
+- Create `view_update_size()` and `view_update_position()` and include
+  damage() functions in these
+- Rename `has_ssd()`
+- In `xdg_new`, rename all `handle*` functions to `*_notify()`
+- Sort out osd.c
 - menu: handle some basic key events
 - menu: parse menu.xml
 - implement wlr-output-management support
