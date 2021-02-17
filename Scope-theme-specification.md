@@ -70,13 +70,13 @@ Reference: [http://openbox.org/wiki/Help:Themes](http://openbox.org/wiki/Help:Th
 |          | 6.7.7     | inactive window button textures | window.inactive.button.toggled.hover.bg
 |          | 6.7.8     | inactive window button textures | window.inactive.button.toggled.bg
 |          | 6.8.1     | menu colors                     | menu.title.text.color
-|          | 6.8.2     | menu colors                     | menu.items.text.color
+| complete | 6.8.2     | menu colors                     | menu.items.text.color
 |          | 6.8.3     | menu colors                     | menu.items.disabled.text.color
-|          | 6.8.4     | menu colors                     | menu.items.active.text.color
+| complete | 6.8.4     | menu colors                     | menu.items.active.text.color
 |          | 6.8.5     | menu colors                     | menu.items.active.disabled.text.color
 |          | 6.8.6     | menu colors                     | menu.separator.color
-|          | 6.9.1     | menu textures                   | menu.items.bg
-|          | 6.9.2     | menu textures                   | menu.items.active.bg
+| complete | 6.9.1     | menu textures                   | menu.items.bg
+| complete | 6.9.2     | menu textures                   | menu.items.active.bg
 |          | 6.9.3     | menu textures                   | menu.title.bg
 |          | 6.10.1    | osd textures                    | osd.bg
 |          | 6.10.2    | osd textures                    | osd.label.bg

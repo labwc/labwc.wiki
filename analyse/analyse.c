@@ -58,5 +58,6 @@ main(int argc, char *argv[])
 
 	printf("| %s | %d | %d | %.0f% |\n", argv[2], nr_items,
 	       nr_items - nr_out_of_scope, percentage_complete);
+	fprintf(stderr, "nr_complete=%d\n", nr_complete);
 
 }
