@@ -1,12 +1,12 @@
 # Roadmap to 0.1.0
 
-- Consider where view co-ordinates are made output local (probably not in
-  `render_rect()`). Consider introducing `output->lx` and `output->ly`
-- Should we consider `popup.new_surface`?
-  Popup damage doesn't seem to work quite right
+- On SIGHUP, reload icons and menu content/texture
+
+# Roadmap to 0.2.0
+
+- Consider where view co-ordinates are made output local (probably not in `render_rect()`). Consider introducing `output->lx` and `output->ly`
 - Put `output*` and `render*` functions next to each other
-- Create `view_update_size()` and `view_update_position()` and include
-  damage() functions in these
+- Create `view_update_size()` and `view_update_position()` and include damage() functions in these
 - Rename `has_ssd()`
 - In `xdg_new`, rename all `handle*` functions to `*_notify()`
 - Sort out osd.c
@@ -18,13 +18,13 @@
 - Convert man-pages to scdoc
 - Tidy up osd.c
 - Add `theme_dir_reset()` option to save reloading for every icon
-- Reload icons on SIGHUP
 - Add xwayland and xdg-shell init function to simplify header file
 - Button action on release rather than press
 - Refactor output.c - create list of decoration items rather than recalculating them in output.c
 - Support 'maximize' and add `desktop_arrange_views()` to support `output->usable` area (see by layers.c)
 - seat: unfocus popups when changing focus
 - show window title
+- Should we consider `popup.new_surface` (seems to work okay without)
 
 # Later
 
