@@ -22,8 +22,8 @@ Then, follow these steps:
 ```
 sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
 
-# If you're on Buster, you'll need to get a later version of meson, wayland
-# and wayland-protocols
+# If you're on Buster, you'll need to get a later version of meson, wayland,
+# wayland-protocols and possibly others.
 
 git clone https://github.com/johanmalm/labwc
 cd labwc
