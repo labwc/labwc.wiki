@@ -11,4 +11,8 @@
 - [configuration](Scope-configuration)
 - [actions](Scope-actions)
 
+<h3>Howtos</h3>
+
+- [display manager](Display-Manager)
+
 
