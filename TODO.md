@@ -3,7 +3,10 @@
 - Re-consider how `xbm_icons` are called from theme.c
 - `s/rcxml_read/rcxml_init/`
 - Split `menu_configure` to init/finish
-- Take into account grab-width when clicking
+- deco.c: create list of decoration items rather than recalculating them in output.c
+	- Take into account grab-width when clicking
+	- Refactor `get_resize_edges()` to make handle sit outside `wlr_surface`
+	  This will help set the right `cursor_name` on entering surface
 - Nautilus renaming doesn't damage properly - not sure how to fix. Might need to consider `popup.new_surface`
 - Add `theme_dir_reset()` option to save reloading for every icon
 - Consider where view co-ordinates are made output local (probably not in `render_rect()`). Consider introducing `output->lx` and `output->ly`
@@ -15,12 +18,10 @@
 - Sort out osd.c
 - Move `begin_interactive()` to action.c
 - Add xwayland and xdg-shell init function to simplify header file
-- deco.c: create list of decoration items rather than recalculating them in output.c
 
 # New features
 
 - Add `desktop_arrange_views()` to support `output->usable` area (set by layers.c)
-- Remember natural geometry on unmaximize
 - menu: handle some basic key events
 - implement wlr-output-management support
 - xdg-shell: if !istopmost(), centre on parent
