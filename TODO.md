@@ -1,15 +1,13 @@
 # Before v0.1.0
 
-- deco.c: create list of decoration items rather than recalculating them in output.c
-	- Take into account grab-width when clicking
-	- Refactor `get_resize_edges()` to make handle sit outside `wlr_surface`
-	  This will help set the right `cursor_name` on entering surface
-- Fix damage when scrolling in firefox
-- Nautilus renaming doesn't damage properly - not sure how to fix. Might need to consider `popup.new_surface`
 - Convert man-pages to scdoc
 
 # Code tidy up
 
+- deco.c: create list of decoration items rather than recalculating them in output.c
+	- Take into account grab-width when clicking
+	- Refactor `get_resize_edges()` to make handle sit outside `wlr_surface`
+	  This will help set the right `cursor_name` on entering surface
 - Re-consider how `xbm_icons` are called from theme.c
 - `s/rcxml_read/rcxml_init/`
 - Split `menu_configure` to init/finish
