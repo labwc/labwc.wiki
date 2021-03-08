@@ -1,7 +1,3 @@
-# Before v0.1.0
-
-- Convert man-pages to scdoc
-
 # Code tidy up
 
 - deco.c: create list of decoration items rather than recalculating them in output.c
