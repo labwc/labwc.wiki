@@ -263,13 +263,13 @@ Sections 2-7 refer directly to the the openbox 3.4 specification.
 |  C  |          | 6.13.3    | text shadows                    | `menu.items.font`
 |  C  |          | 6.13.4    | text shadows                    | `menu.title.text.font`
 |  C  |          | 6.13.5    | text shadows                    | `osd.label.text.font`
-|  A  | complete | 7.1       | menu                            | `id`
-|  B  |          |           | menu                            | `label`
-|  C  |          |           | menu                            | `icon`
-|  B  |          |           | menu                            | `execute`
-|  A  | complete |           | menu item                       | `label`
-|  C  |          |           | menu item                       | `icon`
-|  A  | complete |           | menu item                       | `action`
-|  A  |          |           | menu separator                  | `label`
-|  C  |          |           | menu                            | Support menu shortcuts
+|  A  | complete | 7.1.1     | menu                            | `id`
+|  B  |          | 7.1.2     | menu                            | `label`
+|  C  |          | 7.1.3     | menu                            | `icon`
+|  B  |          | 7.1.4     | menu                            | `execute`
+|  C  |          | 7.1.5     | menu                            | Support menu shortcuts
+|  A  | complete | 7.2.1     | menu item                       | `label`
+|  C  |          | 7.2.2     | menu item                       | `icon`
+|  A  | complete | 7.2.3     | menu item                       | `action`
+|  A  |          | 7.3       | menu separator                  | `label`
 
