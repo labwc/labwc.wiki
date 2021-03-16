@@ -25,7 +25,7 @@ Sections 2-7 refer directly to the the openbox 3.4 specification.
 
 
 | Cat | Status   | Reference | Category                        | Description
-| --- | -------- | --------- | ------------------------------- |
+| --- | -------- | --------- | ------------------------------- | -----------
 |  A  | complete | 1.1       | General                         | Optionally support Xwayland
 |  A  | complete | 1.2       | General                         | Parse `$XDG_CONFIG_DIR/rc.xml`
 |  A  | complete | 1.3       | General                         | Parse `$XDG_CONFIG_DIR/environment`
