@@ -28,7 +28,6 @@ sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
 git clone https://github.com/johanmalm/labwc
 cd labwc
 git clone https://github.com/swaywm/wlroots subprojects/wlroots
-cd subprojects/wlroots && git checkout 0.12.0 && cd ../..
 meson build
 ninja -C build
 ```
@@ -43,7 +42,6 @@ The following works on Ubuntu 20.04
 git clone https://github.com/johanmalm/labwc
 cd labwc
 git clone https://github.com/swaywm/wlroots subprojects/wlroots
-cd subprojects/wlroots && git checkout 0.12.0 && cd ../..
 meson build
 ninja -C build
 ```
