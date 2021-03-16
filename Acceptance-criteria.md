@@ -1,0 +1,275 @@
+# labwc acceptance criteria
+
+The objective for v1.0 is to produce a solid foundation for a wlroots-based
+stacking compositor with a small feature set and simple code base.
+
+Acceptance criteria items are categorised as follows:
+
+- `A`: in-scope - mandatory for core product
+- `B`: discretionary
+- `C`: out-of-scope - not intended to be implemented
+
+Acceptance criteria are organised into the sections listed below.
+
+The first digit in the reference number refers to the section.
+
+Sections 2-7 refer directly to the the openbox 3.4 specification.
+
+1. General
+2. Configuration [http://openbox.org/wiki/Help:Configuration](http://openbox.org/wiki/Help:Configuration)
+3. Bindings [http://openbox.org/wiki/Help:Bindings](http://openbox.org/wiki/Help:Bindings)
+4. Global Actions [http://openbox.org/wiki/Help:Actions](http://openbox.org/wiki/Help:Actions)
+5. Window Actions [http://openbox.org/wiki/Help:Actions](http://openbox.org/wiki/Help:Actions)
+6. Theme [http://openbox.org/wiki/Help:Themes](http://openbox.org/wiki/Help:Themes)
+7. Menus [http://openbox.org/wiki/Help:Menus](http://openbox.org/wiki/Help:Menus)
+
+
+| Cat | Status   | Reference | Category                        | Description
+| --- | -------- | --------- | ------------------------------- |
+|  A  | complete | 1.1       | General                         | Optionally support Xwayland
+|  A  | complete | 1.2       | General                         | Parse `$XDG_CONFIG_DIR/rc.xml`
+|  A  | complete | 1.3       | General                         | Parse `$XDG_CONFIG_DIR/environment`
+|  A  | complete | 1.4       | General                         | Parse `$XDG_CONFIG_DIR/autostart`
+|  A  | complete | 1.5       | General                         | Parse `$XDG_CONFIG_DIR/menu.xml`
+|  A  | complete | 1.6       | General                         | Parse openbox themes files and associated xbm icons
+|  A  | complete | 1.7       | General                         | Catch SIGHUP to re-load config file and theme
+|  A  | complete | 1.8       | General                         | Support both CSD and SSD
+|  A  | complete | 1.9       | General                         | Support maximize, iconify, close buttons
+|  A  | complete | 1.10.1    | General                         | Support layer-shell protocol applications
+|  A  |          | 1.10.2    | General                         | Support layer-shell 'exclusive' zone
+|  A  | complete | 1.11      | General                         | Support damage tracking to reduce CPU usage
+|  A  | complete | 1.12      | General                         | Support wlr-output-management protocol
+|  A  |          | 1.13      | General                         | Support HiDPI
+|  A  |          | 1.14      | General                         | Support on-screen display (osd)
+|  A  |          | 1.15      | General                         | Support libinput configuration
+|  A  |          | 1.16      | General                         | Support drag-n-drop
+|  A  |          | 1.17      | General                         | Support foreign-toplevel protocol
+|  B  |          | 2.1.1     | resistance                      | `strength`
+|  A  |          | 2.1.2     | resistance                      | `screen_edge_strength`
+|  C  |          | 2.2.1     | focus                           |
+|  C  |          | 2.3.1     | placement                       | `policy`
+|  A  |          | 2.3.2     | placement                       | `center`
+|  A  | complete | 2.4.1     | theme                           | `name`
+|  B  |          | 2.4.2     | theme                           | `titleLayout`
+|  B  |          | 2.4.4     | theme                           | `keepBorder`
+|  C  |          | 2.4.5     | theme                           | `animateIconify`
+|  A  | partial  | 2.4.6     | theme                           | `<font place="ActiveWindow">` N.B. title not yet supported, but this variable sets title height
+|  B  |          | 2.4.7     | theme                           | `<font place="InactiveWindow">`
+|  B  |          | 2.4.8     | theme                           | `<font place="MenuHeader">`
+|  B  |          | 2.4.9     | theme                           | `<font place="MenuItem">`
+|  B  |          | 2.4.10    | theme                           | `<font place="OnScreenDisplay">`
+|  C  |          | 2.5.1     | desktop                         |
+|  C  |          | 2.6.1     | resize                          |
+|  B  |          | 2.7.1     | applications                    | `decor`
+|  C  |          | 2.7.2     | applications                    | `shade`
+|  B  |          | 2.7.3     | applications                    | `position`
+|  B  |          | 2.7.4     | applications                    | `size`
+|  C  |          | 2.7.5     | applications                    | `focus`
+|  C  |          | 2.7.6     | applications                    | `desktop`
+|  C  |          | 2.7.7     | applications                    | `layer`
+|  C  |          | 2.7.8     | applications                    | `iconic`
+|  C  |          | 2.7.9     | applications                    | `skip_pager`
+|  C  |          | 2.7.10    | applications                    | `skip_taskbar`
+|  C  |          | 2.7.11    | applications                    | `fullscreen`
+|  C  |          | 2.7.12    | applications                    | `maximized`
+|  C  |          | 2.8.1     | keyboard                        | `rebindOnMappingNotify`
+|  C  |          | 2.8.2     | keyboard                        | `chainQuitKey`
+|  A  |          | 2.8.3     | keyboard                        | `keybind`
+|  C  |          | 2.9.1     | mouse                           | `dragThreshold`
+|  A  |          | 2.9.2     | mouse                           | `doubleClickTime`
+|  C  |          | 2.9.3     | mouse                           | `screenEdgeWarpTime`
+|  A  |          | 2.9.3     | mouse                           | `context`
+|  C  |          | 2.10.1    | margins                         |
+|  B  |          | 2.11.1    | menu                            | `hideDelay`
+|  C  |          | 2.11.2    | menu                            | `middle`
+|  B  |          | 2.11.3    | menu                            | `submenuShowDelay`
+|  C  |          | 2.11.4    | menu                            | `applicationIcons`
+|  C  |          | 2.11.5    | menu                            | `manageDesktops`
+|  B  |          | 2.11.6    | menu                            | `file`
+|  C  |          | 2.12.1    | dock                            |
+|  A  | complete | 3.1.1     | keyboard keybind                | `key`
+|  A  | complete | 3.1.2     | keyboard keybind                | `action.name`
+|  A  | complete | 3.1.3     | keyboard keybind                | `action.menu`
+|  A  | complete | 3.1.4     | keyboard keybind                | Support modifier keys
+|  C  |          | 3.1.5     | keyboard keybind                | Support key chains
+|  A  |          | 3.2.1     | mouse binding                   | `context.name`
+|  A  |          | 3.2.2     | mouse binding                   | `mousebind.button`
+|  A  |          | 3.2.3     | mouse binding                   | `mousebind.action`
+|  B  |          | 3.3.1     | mouse context                   | `Frame`
+|  B  |          | 3.3.2     | mouse context                   | `Client`
+|  B  |          | 3.3.3     | mouse context                   | `Desktop`
+|  B  |          | 3.3.4     | mouse context                   | `Root`
+|  A  |          | 3.3.5     | mouse context                   | `Titlebar`
+|  B  |          | 3.3.6     | mouse context                   | `Top`
+|  B  |          | 3.3.7     | mouse context                   | `Bottom`
+|  B  |          | 3.3.8     | mouse context                   | `Left`
+|  B  |          | 3.3.9     | mouse context                   | `Right`
+|  B  |          | 3.3.10    | mouse context                   | `TLCorner`
+|  B  |          | 3.3.11    | mouse context                   | `TRCorner`
+|  B  |          | 3.3.12    | mouse context                   | `BLCorner`
+|  B  |          | 3.3.13    | mouse context                   | `BRCorner`
+|  B  |          | 3.3.14    | mouse context                   | `Icon`
+|  A  |          | 3.3.15    | mouse context                   | `Iconfiy`
+|  A  |          | 3.3.16    | mouse context                   | `Maximize`
+|  A  |          | 3.3.17    | mouse context                   | `Close`
+|  C  |          | 3.3.18    | mouse context                   | `AllDesktops`
+|  C  |          | 3.3.19    | mouse context                   | `Shade`
+|  C  |          | 3.3.20    | mouse context                   | `Moveresize`
+|  A  |          | 3.4.1     | mouse button                    | `Left`
+|  A  |          | 3.4.1     | mouse button                    | `Right`
+|  B  |          | 3.4.1     | mouse button                    | `Middle`
+|  A  |          | 3.4.1     | mouse button                    | `Up` (scroll)
+|  A  |          | 3.4.1     | mouse button                    | `Down` (scroll)
+|  A  |          | 3.5.1     | mouse event                     | `Press`
+|  A  |          | 3.5.2     | mouse event                     | `Click`
+|  A  |          | 3.5.3     | mouse event                     | `DoubleClick`
+|  A  |          | 3.5.4     | mouse event                     | `Release`
+|  B  |          | 3.5.5     | mouse event                     | `Drag`
+|  A  | complete | 4.1       | global action                   | `Execute`
+|  A  | complete | 4.2       | global action                   | `ShowMenu`
+|  A  | complete | 4.3       | global action                   | `NextWindow`
+|  C  |          | 4.4       | global action                   | `PreviousWindow`
+|  B  |          | 4.5       | global action                   | `DirectionalCycleWindows`
+|  B  |          | 4.6       | global action                   | `DirectionalTargetWindows`
+|  C  |          | 4.7       | global action                   | `GoToDesktop`
+|  C  |          | 4.8       | global action                   | `AddDesktop`
+|  C  |          | 4.9       | global action                   | `RemoveDesktop`
+|  B  |          | 4.10      | global action                   | `ToggleShowDesktop`
+|  C  |          | 4.11      | global action                   | `ToggleDockAutohide`
+|  A  | complete | 4.12      | global action                   | `Reconfigure`
+|  B  |          | 4.13      | global action                   | `Restart`
+|  A  | complete | 4.14      | global action                   | `Exit`
+|  B  |          | 4.15      | global action                   | `SessionLogout`
+|  C  |          | 4.16      | global action                   | `Debug`
+|  A  |          | 5.1       | window action                   | `Focus`
+|  A  |          | 5.2       | window action                   | `Raise`
+|  B  |          | 5.3       | window action                   | `Lower`
+|  B  |          | 5.4       | window action                   | `RaiseLower`
+|  B  |          | 5.5       | window action                   | `UnFocus`
+|  B  |          | 5.6       | window action                   | `FocusToBottom`
+|  A  |          | 5.7       | window action                   | `Iconify`
+|  A  |          | 5.8       | window action                   | `Close`
+|  B  |          | 5.9       | window action                   | `ToggleShade`
+|  B  |          | 5.10      | window action                   | `Shade`
+|  B  |          | 5.11      | window action                   | `Unshade`
+|  C  |          | 5.12      | window action                   | `ToggleOmnipresent`
+|  A  |          | 5.13      | window action                   | `ToggleMaximize`
+|  B  |          | 5.14      | window action                   | `Maximize`
+|  B  |          | 5.15      | window action                   | `Unmaximize`
+|  B  |          | 5.16      | window action                   | `ToggleFullscreen`
+|  B  |          | 5.17      | window action                   | `Decorate`
+|  B  |          | 5.18      | window action                   | `Undecorate`
+|  C  |          | 5.19      | window action                   | `SendToDesktop`
+|  A  |          | 5.20      | window action                   | `Move`
+|  A  |          | 5.21      | window action                   | `Resize`
+|  B  |          | 5.22      | window action                   | `MoveResizeTo`
+|  B  |          | 5.23      | window action                   | `MoveRelative`
+|  B  |          | 5.24      | window action                   | `ResizeRelative`
+|  B  |          | 5.25      | window action                   | `MoveToEdge`
+|  B  |          | 5.26      | window action                   | `GrowToEdge`
+|  B  |          | 5.27      | window action                   | `GrowToFill`
+|  B  |          | 5.28      | window action                   | `ShrinkToEdge`
+|  C  |          | 5.29      | window action                   | `If`
+|  C  |          | 5.30      | window action                   | `ForEach`
+|  C  |          | 5.31      | window action                   | `Stop`
+|  C  |          | 5.32      | window action                   | `ToggleAlwaysOnTop`
+|  C  |          | 5.33      | window action                   | `ToggleAlwaysOnBottom`
+|  C  |          | 5.34      | window action                   | `SendToLayer`
+|  A  |          | 6.1.1     | geometry                        | `border.width`
+|  A  |          | 6.1.2     | geometry                        | `menu.border.width`
+|  A  |          | 6.1.3     | geometry                        | `menu.separator.width`
+|  B  |          | 6.1.4     | geometry                        | `menu.separator.padding.width`
+|  B  |          | 6.1.5     | geometry                        | `menu.separator.padding.height`
+|  A  |          | 6.1.6     | geometry                        | `osd.border.width`
+|  B  |          | 6.1.7     | geometry                        | `window.client.padding.width`
+|  B  |          | 6.1.8     | geometry                        | `window.client.padding.height`
+|  A  |          | 6.1.9     | geometry                        | `window.handle.width`
+|  B  |          | 6.1.10    | geometry                        | `padding.width`
+|  B  |          | 6.1.11    | geometry                        | `padding.height`
+|  B  |          | 6.1.12    | geometry                        | `menu.overlap.x`
+|  B  |          | 6.1.13    | geometry                        | `menu.overlap.y`
+|  B  |          | 6.1.14    | geometry                        | `menu.overlap`
+|  A  |          | 6.2.1     | border colors                   | `window.active.border.color`
+|  B  |          | 6.2.2     | border colors                   | `window.active.title.separator.color`
+|  A  |          | 6.2.3     | border colors                   | `window.inactive.border.color`
+|  B  |          | 6.2.4     | border colors                   | `window.inactive.title.separator.color`
+|  A  |          | 6.2.5     | border colors                   | `border.color`
+|  B  |          | 6.2.6     | border colors                   | `window.active.client.color`
+|  B  |          | 6.2.7     | border colors                   | `window.inactive.client.color`
+|  B  |          | 6.2.8     | border colors                   | `menu.border.color`
+|  A  |          | 6.2.9     | border colors                   | `osd.border.color`
+|  A  |          | 6.3.1     | titlebar colors                 | `window.active.label.text.color`
+|  A  |          | 6.3.2     | titlebar colors                 | `window.inactive.label.text.color`
+|  A  | complete | 6.3.3     | titlebar colors                 | `window.active.button.unpressed.image.color`
+|  A  |          | 6.3.4     | titlebar colors                 | `window.active.button.pressed.image.color`
+|  B  |          | 6.3.5     | titlebar colors                 | `window.active.button.disabled.image.color`
+|  A  |          | 6.3.6     | titlebar colors                 | `window.active.button.hover.image.color`
+|  B  |          | 6.3.7     | titlebar colors                 | `window.active.button.toggled.unpressed.image.color`
+|  B  |          | 6.3.8     | titlebar colors                 | `window.active.button.toggled.pressed.image.color`
+|  B  |          | 6.3.9     | titlebar colors                 | `window.active.button.toggled.hover.image.color`
+|  B  |          | 6.3.10    | titlebar colors                 | `window.active.button.toggled.image.color`
+|  A  | complete | 6.3.11    | titlebar colors                 | `window.inactive.button.unpressed.image.color`
+|  A  |          | 6.3.12    | titlebar colors                 | `window.inactive.button.pressed.image.color`
+|  B  |          | 6.3.13    | titlebar colors                 | `window.inactive.button.disabled.image.color`
+|  A  |          | 6.3.14    | titlebar colors                 | `window.inactive.button.hover.image.color`
+|  B  |          | 6.3.15    | titlebar colors                 | `window.inactive.button.toggled.unpressed.image.color`
+|  B  |          | 6.3.16    | titlebar colors                 | `window.inactive.button.toggled.pressed.image.color`
+|  B  |          | 6.3.17    | titlebar colors                 | `window.inactive.button.toggled.hover.image.color`
+|  B  |          | 6.3.18    | titlebar colors                 | `window.inactive.button.toggled.image.color`
+|  A  | complete | 6.4.1     | active window textures          | `window.active.title.bg`
+|  B  |          | 6.4.2     | active window textures          | `window.active.label.bg`
+|  A  | complete | 6.4.3     | active window textures          | `window.active.handle.bg`
+|  B  |          | 6.4.4     | active window textures          | `window.active.grip.bg`
+|  A  | complete | 6.5.1     | inactive window textures        | `window.inactive.title.bg`
+|  B  |          | 6.5.2     | inactive window textures        | `window.inactive.label.bg`
+|  A  |          | 6.5.3     | inactive window textures        | `window.inactive.handle.bg`
+|  B  |          | 6.5.4     | inactive window textures        | `window.inactive.grip.bg`
+|  B  |          | 6.6.1     | active window button textures   | `window.active.button.unpressed.bg`
+|  B  |          | 6.6.2     | active window button textures   | `window.active.button.pressed.bg`
+|  B  |          | 6.6.3     | active window button textures   | `window.active.button.hover.bg`
+|  B  |          | 6.6.4     | active window button textures   | `window.active.button.disabled.bg`
+|  B  |          | 6.6.5     | active window button textures   | `window.active.button.toggled.unpressed.bg`
+|  B  |          | 6.6.6     | active window button textures   | `window.active.button.toggled.pressed.bg`
+|  B  |          | 6.6.7     | active window button textures   | `window.active.button.toggled.hover.bg`
+|  B  |          | 6.6.8     | active window button textures   | `window.active.button.toggled.bg`
+|  B  |          | 6.7.1     | inactive window button textures | `window.inactive.button.unpressed.bg`
+|  B  |          | 6.7.2     | inactive window button textures | `window.inactive.button.pressed.bg`
+|  B  |          | 6.7.3     | inactive window button textures | `window.inactive.button.hover.bg`
+|  B  |          | 6.7.4     | inactive window button textures | `window.inactive.button.disabled.bg`
+|  B  |          | 6.7.5     | inactive window button textures | `window.inactive.button.toggled.unpressed.bg`
+|  B  |          | 6.7.6     | inactive window button textures | `window.inactive.button.toggled.pressed.bg`
+|  B  |          | 6.7.7     | inactive window button textures | `window.inactive.button.toggled.hover.bg`
+|  B  |          | 6.7.8     | inactive window button textures | `window.inactive.button.toggled.bg`
+|  A  |          | 6.8.1     | menu colors                     | `menu.title.text.color`
+|  A  | complete | 6.8.2     | menu colors                     | `menu.items.text.color`
+|  B  |          | 6.8.3     | menu colors                     | `menu.items.disabled.text.color`
+|  A  | complete | 6.8.4     | menu colors                     | `menu.items.active.text.color`
+|  B  |          | 6.8.5     | menu colors                     | `menu.items.active.disabled.text.color`
+|  A  |          | 6.8.6     | menu colors                     | `menu.separator.color`
+|  A  | complete | 6.9.1     | menu textures                   | `menu.items.bg`
+|  A  | complete | 6.9.2     | menu textures                   | `menu.items.active.bg`
+|  B  |          | 6.9.3     | menu textures                   | `menu.title.bg`
+|  A  |          | 6.10.1    | osd textures                    | `osd.bg`
+|  B  |          | 6.10.2    | osd textures                    | `osd.label.bg`
+|  B  |          | 6.10.3    | osd textures                    | `osd.hilight.bg`
+|  B  |          | 6.10.4    | osd textures                    | `osd.unhilight.bg`
+|  B  |          | 6.11.1    | osd colors                      | `osd.label.text.color`
+|  A  |          | 6.11.2    | osd colors                      | `osd.hilight.bg.color`
+|  A  |          | 6.11.3    | osd colors                      | `osd.unhilight.bg.color`
+|  B  |          | 6.12.1    | text justification              | `window.label.text.justify`
+|  B  |          | 6.12.2    | text justification              | `menu.title.text.justify`
+|  C  |          | 6.13.1    | text shadows                    | `window.active.label.text.font`
+|  C  |          | 6.13.2    | text shadows                    | `window.inactive.label.text.font`
+|  C  |          | 6.13.3    | text shadows                    | `menu.items.font`
+|  C  |          | 6.13.4    | text shadows                    | `menu.title.text.font`
+|  C  |          | 6.13.5    | text shadows                    | `osd.label.text.font`
+|  A  | complete | 7.1       | menu                            | `id`
+|  B  |          |           | menu                            | `label`
+|  C  |          |           | menu                            | `icon`
+|  B  |          |           | menu                            | `execute`
+|  A  | complete |           | menu item                       | `label`
+|  C  |          |           | menu item                       | `icon`
+|  A  | complete |           | menu item                       | `action`
+|  A  |          |           | menu separator                  | `label`
+|  C  |          |           | menu                            | Support menu shortcuts
+
