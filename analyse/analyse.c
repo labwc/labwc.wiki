@@ -1,47 +1,72 @@
 #define _POSIX_C_SOURCE 200809L
+#include <stdbool.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
-static int nr_items;
-static int nr_complete;
-static int nr_out_of_scope;
+static int nr_cat_a_items;
+static int nr_complete_items;
+static bool arg_print_stats;
+static bool arg_filter_incomplete_cat_a;
+
+void
+print_without_first_column(char *line)
+{
+	if (line[0] == '|') {
+		printf("%s\n", line + 6);
+	} else {
+		printf("%s\n", line);
+	}
+}
 
 void
 process_line(char *line)
 {
+	static bool in_table;
+
 	if (!line) {
 		return;
 	}
 
-	if (!strncmp(line, "|", 1)) {
-		++nr_items;
+	if (!strncmp(line, "|  A", 4)) {
+		++nr_cat_a_items;
 	}
-	if (!strncmp(line, "| complete", 10)) {
-		++nr_complete;
-	} else if (!strncmp(line, "| out-of-scope", 14)) {
-		++nr_out_of_scope;
+	if (strstr(line, "complete")) {
+		++nr_complete_items;
+	}
+	if (arg_filter_incomplete_cat_a) {
+		if (!in_table) {
+			print_without_first_column(line);
+		} else {
+			if (!strncmp(line, "|  A", 4) && !strstr(line, "complete")) {
+				print_without_first_column(line);
+			}
+		}
+	}
+	if (!strncmp(line, "| --- |", 7)) {
+		in_table = true;
 	}
 }
 
 int
 main(int argc, char *argv[])
 {
-	if (argc != 3) {
-		fprintf(stderr, "Usage: %s <filename> <description>\n", argv[0]);
+	if (argc != 2) {
+		fprintf(stderr, "Usage: %s < input\n", argv[0]);
 		exit(EXIT_FAILURE);
 	}
-
-	FILE *stream = fopen(argv[1], "r");
-	if (!stream) {
-		perror("fopen");
-		exit(EXIT_FAILURE);
+	for (int i = 1; i < argc ; ++i) {
+		if (!strcmp(argv[i], "--stats")) {
+			arg_print_stats = true;
+		} else if (!strcmp(argv[i], "--filter-incomplete-cat-a")) {
+			arg_filter_incomplete_cat_a = true;
+		}
 	}
 
 	char *line = NULL;
 	size_t len = 0;
-	while ((getline(&line, &len, stream) != -1)) {
+	while ((getline(&line, &len, stdin) != -1)) {
 		char *p = strrchr(line, '\n');
 		if (p) {
 			*p = '\0';
@@ -49,15 +74,8 @@ main(int argc, char *argv[])
 		process_line(line);
 	}
 	free(line);
-	fclose(stream);
 
-	/* do not count the first two lines in the table */
-	nr_items -= 2;
-
-	double percentage_complete = 100.0 * nr_complete / (nr_items - nr_out_of_scope);
-
-	printf("| %s | %d | %d | %.0f% |\n", argv[2], nr_items,
-	       nr_items - nr_out_of_scope, percentage_complete);
-	fprintf(stderr, "nr_complete=%d\n", nr_complete);
-
+	if (arg_print_stats) {
+		printf("%d/%d\n", nr_complete_items, nr_cat_a_items);
+	}
 }

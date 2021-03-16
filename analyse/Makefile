@@ -6,9 +6,8 @@ analyse: analyse.o
 	$(CC) $(CFLAGS) -o analyse analyse.o $(LIBS)
 
 test:
-	./analyse ../Roadmap-themerc.md
-	./analyse ../Roadmap-rcxml.md
-	./analyse ../Roadmap-actions.md
+	@./analyse --stats < ../Acceptance-criteria.md
+	@./analyse --filter-incomplete-cat-a < ../Acceptance-criteria.md > AC-incomplete-cat-A.md
 
 clean:
 	@rm -f analyse *.o
