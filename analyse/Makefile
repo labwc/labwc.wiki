@@ -1,13 +1,12 @@
-CFLAGS=-g
-
-all: analyse
+CFLAGS=-Wall -g
 
 analyse: analyse.o
-	$(CC) $(CFLAGS) -o analyse analyse.o $(LIBS)
+	$(CC) $(CFLAGS) -o $@ $^
 
 test:
 	@./analyse --stats < ../Acceptance-criteria.md
-	@./analyse --filter-incomplete-cat-a < ../Acceptance-criteria.md > AC-incomplete-cat-A.md
+	@./analyse --incomplete-a < ../Acceptance-criteria.md > ../Minimum-viable-product-outstanding-items.md
+	@./analyse --complete-a < ../Acceptance-criteria.md > ../Minimum-viable-product-complete-items.md
 
 clean:
 	@rm -f analyse *.o

@@ -6,47 +6,49 @@
 #include <string.h>
 
 static int nr_cat_a_items;
-static int nr_complete_items;
+static int nr_complete_cat_a_items;
 static bool arg_print_stats;
-static bool arg_filter_incomplete_cat_a;
+static bool arg_print_incomplete_cat_a_items;
+static bool arg_print_complete_cat_a_items;
 
 void
-print_without_first_column(char *line)
+print(char *line)
 {
-	if (line[0] == '|') {
-		printf("%s\n", line + 6);
+	if (arg_print_stats)
+		return;
+	/* strip first column */
+	printf("%s\n", line + 6);
+}
+
+void
+process_cat_a_item(char *line)
+{
+	++nr_cat_a_items;
+	if (strstr(line, "complete")) {
+		++nr_complete_cat_a_items;
+		if (arg_print_incomplete_cat_a_items)
+			print(line);
 	} else {
-		printf("%s\n", line);
+		if (arg_print_complete_cat_a_items)
+			print(line);
 	}
 }
 
 void
 process_line(char *line)
 {
-	static bool in_table;
+	static bool have_printed_header;
 
-	if (!line) {
+	if (line[0] != '|')
+		return;
+	if (!have_printed_header) {
+		print(line);
+		if (!strncmp(line, "| --- |", 7))
+			have_printed_header = true;
 		return;
 	}
-
-	if (!strncmp(line, "|  A", 4)) {
-		++nr_cat_a_items;
-	}
-	if (strstr(line, "complete")) {
-		++nr_complete_items;
-	}
-	if (arg_filter_incomplete_cat_a) {
-		if (!in_table) {
-			print_without_first_column(line);
-		} else {
-			if (!strncmp(line, "|  A", 4) && !strstr(line, "complete")) {
-				print_without_first_column(line);
-			}
-		}
-	}
-	if (!strncmp(line, "| --- |", 7)) {
-		in_table = true;
-	}
+	if (!strncmp(line, "|  A", 4))
+		process_cat_a_item(line);
 }
 
 int
@@ -59,8 +61,10 @@ main(int argc, char *argv[])
 	for (int i = 1; i < argc ; ++i) {
 		if (!strcmp(argv[i], "--stats")) {
 			arg_print_stats = true;
-		} else if (!strcmp(argv[i], "--filter-incomplete-cat-a")) {
-			arg_filter_incomplete_cat_a = true;
+		} else if (!strcmp(argv[i], "--incomplete-a")) {
+			arg_print_incomplete_cat_a_items = true;
+		} else if (!strcmp(argv[i], "--complete-a")) {
+			arg_print_complete_cat_a_items = true;
 		}
 	}
 
@@ -76,6 +80,8 @@ main(int argc, char *argv[])
 	free(line);
 
 	if (arg_print_stats) {
-		printf("%d/%d\n", nr_complete_items, nr_cat_a_items);
+		printf("Cat A total number: %d\n", nr_cat_a_items);
+		printf("Cat A complete:     %d\n", nr_complete_cat_a_items);
+		printf("Cat A %% complete:   %.0f\n", 100.0 * nr_complete_cat_a_items / (nr_complete_cat_a_items + nr_cat_a_items));
 	}
 }
