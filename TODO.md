@@ -53,23 +53,8 @@
 # Later
 
 - window.active.border.color (remove handle theme option)
-
 - window.inactive.border.color
-
 - padding.height
-
 - padding.width
-
 - theme: button background colors from themerc (instead of the hard-coded hover color)
-
-- theme: support <theme><titleLayout>NLIMC</titleLayout></theme>
-
-- theme: border.width (deco.c currently uses hardcoded constant)
-
-- theme: padding.height (affects `title_height`?)
-
-- Support simple libinput configuration, for example trackpad tapping
-
-- Use `wlr_output_layout_get_box(layout, output)` (see rootston/render.c)
-
 
