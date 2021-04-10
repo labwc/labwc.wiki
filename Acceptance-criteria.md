@@ -40,7 +40,7 @@ Acceptance criteria items are categorised as follows:
 |  A  |          | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
 |  A  | complete | 1.11      | general                         | Support damage tracking to reduce CPU usage             |
 |  A  | complete | 1.12      | general                         | Support wlr-output-management protocol                  |
-|  A  |          | 1.13      | general                         | Support HiDPI                                           |
+|  A  | complete | 1.13      | general                         | Support HiDPI                                           |
 |  A  |          | 1.14      | general                         | Support on-screen display (osd)                         |
 |  A  |          | 1.15      | general                         | Support libinput configuration                          |
 |  A  |          | 1.16      | general                         | Support drag-n-drop                                     |
