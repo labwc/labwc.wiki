@@ -219,7 +219,7 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 6.3.18    | titlebar colors                 | `window.inactive.button.toggled.image.color`            |
 |  A  | complete | 6.4.1     | active window textures          | `window.active.title.bg`                                |
 |  B  |          | 6.4.2     | active window textures          | `window.active.label.bg`                                |
-|  A  | complete | 6.4.3     | active window textures          | `window.active.handle.bg`                               |
+|  C  |          | 6.4.3     | active window textures          | `window.active.handle.bg`                               | We don't support handle.
 |  B  |          | 6.4.4     | active window textures          | `window.active.grip.bg`                                 |
 |  A  | complete | 6.5.1     | inactive window textures        | `window.inactive.title.bg`                              |
 |  B  |          | 6.5.2     | inactive window textures        | `window.inactive.label.bg`                              |
