@@ -26,10 +26,10 @@ process_cat_a_item(char *line)
 	++nr_cat_a_items;
 	if (strstr(line, "complete")) {
 		++nr_complete_cat_a_items;
-		if (arg_print_incomplete_cat_a_items)
+		if (arg_print_complete_cat_a_items)
 			print(line);
 	} else {
-		if (arg_print_complete_cat_a_items)
+		if (arg_print_incomplete_cat_a_items)
 			print(line);
 	}
 }

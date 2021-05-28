@@ -40,7 +40,7 @@ Acceptance criteria items are categorised as follows:
 |  A  |          | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
 |  A  | complete | 1.11      | general                         | Support damage tracking to reduce CPU usage             |
 |  A  | complete | 1.12      | general                         | Support wlr-output-management protocol                  |
-|  A  |          | 1.13      | general                         | Support HiDPI                                           |
+|  A  | complete | 1.13      | general                         | Support HiDPI                                           |
 |  A  |          | 1.14      | general                         | Support on-screen display (osd)                         |
 |  A  |          | 1.15      | general                         | Support libinput configuration                          |
 |  A  |          | 1.16      | general                         | Support drag-n-drop                                     |
@@ -224,7 +224,7 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 6.3.18    | titlebar colors                 | `window.inactive.button.toggled.image.color`            |
 |  A  | complete | 6.4.1     | active window textures          | `window.active.title.bg`                                |
 |  B  |          | 6.4.2     | active window textures          | `window.active.label.bg`                                |
-|  A  | complete | 6.4.3     | active window textures          | `window.active.handle.bg`                               |
+|  C  |          | 6.4.3     | active window textures          | `window.active.handle.bg`                               | We don't support handle.
 |  B  |          | 6.4.4     | active window textures          | `window.active.grip.bg`                                 |
 |  A  | complete | 6.5.1     | inactive window textures        | `window.inactive.title.bg`                              |
 |  B  |          | 6.5.2     | inactive window textures        | `window.inactive.label.bg`                              |

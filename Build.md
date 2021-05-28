@@ -7,9 +7,11 @@ Instructions on how to compile labwc.
 
 # Arch Linux
 
-    sudo pacman -S meson wlroots cairo pango libxml2 glib2
+    sudo pacman -S meson cairo pango libxml2 glib2
     git clone https://github.com/johanmalm/labwc
     cd labwc
+    git clone https://github.com/swaywm/wlroots subprojects/wlroots
+    git clone https://git.sr.ht/~kennylevinsen/seatd subprojects/seatd
     meson build
     ninja -C build
 
@@ -28,20 +30,7 @@ sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
 git clone https://github.com/johanmalm/labwc
 cd labwc
 git clone https://github.com/swaywm/wlroots subprojects/wlroots
-meson build
-ninja -C build
-```
-
-# Ubuntu
-
-Install the same dependencies as for Debian.
-
-The following works on Ubuntu 20.04
-
-```
-git clone https://github.com/johanmalm/labwc
-cd labwc
-git clone https://github.com/swaywm/wlroots subprojects/wlroots
+git clone https://git.sr.ht/~kennylevinsen/seatd subprojects/seatd
 meson build
 ninja -C build
 ```

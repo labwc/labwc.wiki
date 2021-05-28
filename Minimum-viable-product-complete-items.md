@@ -1,5 +1,6 @@
 | Status   | Reference | Category                        | Description                                             | Comment
 | -------- | --------- | ------------------------------- | ------------------------------------------------------- | -------
+<<<<<<< HEAD
 |          | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
 |          | 1.13      | general                         | Support HiDPI                                           |
 |          | 1.14      | general                         | Support on-screen display (osd)                         |
@@ -55,3 +56,42 @@
 |          | 6.11.2    | osd colors                      | `osd.hilight.bg.color`                                  |
 |          | 6.11.3    | osd colors                      | `osd.unhilight.bg.color`                                |
 |          | 7.3       | menu separator                  | `label`                                                 |
+=======
+| complete | 1.1       | general                         | Optionally support Xwayland                             |
+| complete | 1.2       | general                         | Parse `<config-dir>/rc.xml`                             |
+| complete | 1.3       | general                         | Parse `<config-dir>/environment`                        |
+| complete | 1.4       | general                         | Parse `<config-dir>/autostart`                          |
+| complete | 1.5       | general                         | Parse `<config-dir>/menu.xml`                           |
+| complete | 1.6       | general                         | Parse openbox themes files and associated xbm icons     |
+| complete | 1.7       | general                         | Catch SIGHUP to re-load config file and theme           |
+| complete | 1.8       | general                         | Support both CSD and SSD                                |
+| complete | 1.9       | general                         | Support maximize, iconify, close buttons                |
+| complete | 1.10.1    | general                         | Support layer-shell protocol applications               |
+| complete | 1.11      | general                         | Support damage tracking to reduce CPU usage             |
+| complete | 1.12      | general                         | Support wlr-output-management protocol                  |
+| complete | 1.13      | general                         | Support HiDPI                                           |
+| complete | 2.4.1     | theme                           | `name`                                                  |
+| complete | 3.1.1     | keyboard keybind                | `key`                                                   |
+| complete | 3.1.2     | keyboard keybind                | `action.name`                                           |
+| complete | 3.1.3     | keyboard keybind                | `action.menu`                                           |
+| complete | 3.1.4     | keyboard keybind                | Support modifier keys                                   |
+| complete | 4.1       | global action                   | `Execute`                                               |
+| complete | 4.2       | global action                   | `ShowMenu`                                              |
+| complete | 4.3       | global action                   | `NextWindow`                                            |
+| complete | 4.12      | global action                   | `Reconfigure`                                           |
+| complete | 4.14      | global action                   | `Exit`                                                  |
+| complete | 6.1.1     | geometry                        | `border.width`                                          |
+| complete | 6.3.3     | titlebar colors                 | `window.active.button.unpressed.image.color`            |
+| complete | 6.3.11    | titlebar colors                 | `window.inactive.button.unpressed.image.color`          |
+| complete | 6.4.1     | active window textures          | `window.active.title.bg`                                |
+| complete | 6.4.3     | active window textures          | `window.active.handle.bg`                               |
+| complete | 6.5.1     | inactive window textures        | `window.inactive.title.bg`                              |
+| complete | 6.8.2     | menu colors                     | `menu.items.text.color`                                 |
+| complete | 6.8.4     | menu colors                     | `menu.items.active.text.color`                          |
+| complete | 6.9.1     | menu textures                   | `menu.items.bg`                                         |
+| complete | 6.9.2     | menu textures                   | `menu.items.active.bg`                                  |
+| complete | 7.1.1     | menu                            | `id`                                                    |
+| complete | 7.2.1     | menu item                       | `label`                                                 |
+| complete | 7.2.3     | menu item                       | `action`                                                |
+| complete | 8.1       | extra                           | Support rounded top window corners                      | rc.xml `<theme><cornerRadius>`
+>>>>>>> 5f4eb831f266a1c21027d809bdb6e891004dc06c
