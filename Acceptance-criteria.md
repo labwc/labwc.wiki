@@ -47,7 +47,12 @@ Acceptance criteria items are categorised as follows:
 |  A  |          | 1.17      | general                         | Support foreign-toplevel protocol                       |
 |  B  |          | 2.1.1     | resistance                      | `strength`                                              |
 |  A  |          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
-|  C  |          | 2.2.1     | focus                           |                                                         |
+|  C  |          | 2.2.1     | focus                           | `focusNew`                                              |
+|  C  |          | 2.2.2     | focus                           | `focusLast`                                             |
+|  B  | complete | 2.2.3     | focus                           | `followMouse`                                           |
+|  C  |          | 2.2.4     | focus                           | `focusDelay`                                            |
+|  C  |          | 2.2.5     | focus                           | `underMouse`                                            |
+|  B  | complete | 2.2.6     | focus                           | `raiseOnFocus`                                          |
 |  C  |          | 2.3.1     | placement                       | `policy`                                                |
 |  A  |          | 2.3.2     | placement                       | `center`                                                |
 |  A  | complete | 2.4.1     | theme                           | `name`                                                  |
