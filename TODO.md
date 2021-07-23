@@ -1,5 +1,17 @@
 # Code tidy up
 
+- Sort out padding/margin - particularly in output.c
+- Add <core><gap>
+
+- Do the same for buttons as we did for corners
+- Also sort out button background
+- Only use one **texture pointer in ssd.c
+
+- Arrange views to reflect usable_area
+- Support layers popup
+- Adjust view if bigger than screen (e.g. when running under sway, or if an application has been run on a big screen previously)
+- Interact with waybar on second screen
+
 - Can ssd list corner textures be added to theme struct instead? Would make more sense.
 - Launch bemenu on correct output
 - Refactor rendering of buttons. Want 'mouseover' box to be bigger than icon itself.
