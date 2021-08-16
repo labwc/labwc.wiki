@@ -37,14 +37,14 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 1.8       | general                         | Support both CSD and SSD                                |
 |  A  | complete | 1.9       | general                         | Support maximize, iconify, close buttons                |
 |  A  | complete | 1.10.1    | general                         | Support layer-shell protocol applications               |
-|  A  |          | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
+|  A  | partial  | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
 |  A  | complete | 1.11      | general                         | Support damage tracking to reduce CPU usage             |
 |  A  | complete | 1.12      | general                         | Support wlr-output-management protocol                  |
 |  A  | complete | 1.13      | general                         | Support HiDPI                                           |
-|  A  |          | 1.14      | general                         | Support on-screen display (osd)                         |
+|  A  | complete | 1.14      | general                         | Support on-screen display (osd)                         |
 |  A  |          | 1.15      | general                         | Support libinput configuration                          |
 |  A  |          | 1.16      | general                         | Support drag-n-drop                                     |
-|  A  |          | 1.17      | general                         | Support foreign-toplevel protocol                       |
+|  A  | partial  | 1.17      | general                         | Support foreign-toplevel protocol                       |
 |  B  |          | 2.1.1     | resistance                      | `strength`                                              |
 |  A  |          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
 |  C  |          | 2.2.1     | focus                           | `focusNew`                                              |
@@ -54,15 +54,15 @@ Acceptance criteria items are categorised as follows:
 |  C  |          | 2.2.5     | focus                           | `underMouse`                                            |
 |  B  | complete | 2.2.6     | focus                           | `raiseOnFocus`                                          |
 |  C  |          | 2.3.1     | placement                       | `policy`                                                |
-|  A  |          | 2.3.2     | placement                       | `center`                                                |
+|  A  | complete | 2.3.2     | placement                       | `center`                                                | No config - just do it
 |  A  | complete | 2.4.1     | theme                           | `name`                                                  |
 |  B  |          | 2.4.2     | theme                           | `titleLayout`                                           |
 |  B  |          | 2.4.4     | theme                           | `keepBorder`                                            |
 |  C  |          | 2.4.5     | theme                           | `animateIconify`                                        |
-|  A  | partial  | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           | Title not yet supported, but this variable sets title height
+|  A  | complete | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           |
 |  B  |          | 2.4.7     | theme                           | `<font place="InactiveWindow">`                         |
 |  B  |          | 2.4.8     | theme                           | `<font place="MenuHeader">`                             |
-|  B  |          | 2.4.9     | theme                           | `<font place="MenuItem">`                               |
+|  B  | complete | 2.4.9     | theme                           | `<font place="MenuItem">`                               |
 |  B  |          | 2.4.10    | theme                           | `<font place="OnScreenDisplay">`                        |
 |  C  |          | 2.5.1     | desktop                         |                                                         |
 |  C  |          | 2.6.1     | resize                          |                                                         |
@@ -80,7 +80,7 @@ Acceptance criteria items are categorised as follows:
 |  C  |          | 2.7.12    | applications                    | `maximized`                                             |
 |  C  |          | 2.8.1     | keyboard                        | `rebindOnMappingNotify`                                 |
 |  C  |          | 2.8.2     | keyboard                        | `chainQuitKey`                                          |
-|  A  |          | 2.8.3     | keyboard                        | `keybind`                                               |
+|  A  | complete | 2.8.3     | keyboard                        | `keybind`                                               |
 |  C  |          | 2.9.1     | mouse                           | `dragThreshold`                                         |
 |  A  |          | 2.9.2     | mouse                           | `doubleClickTime`                                       |
 |  C  |          | 2.9.3     | mouse                           | `screenEdgeWarpTime`                                    |
@@ -159,15 +159,15 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 5.10      | window action                   | `Shade`                                                 |
 |  B  |          | 5.11      | window action                   | `Unshade`                                               |
 |  C  |          | 5.12      | window action                   | `ToggleOmnipresent`                                     |
-|  A  |          | 5.13      | window action                   | `ToggleMaximize`                                        |
+|  A  | complete | 5.13      | window action                   | `ToggleMaximize`                                        |
 |  B  |          | 5.14      | window action                   | `Maximize`                                              |
 |  B  |          | 5.15      | window action                   | `Unmaximize`                                            |
 |  B  |          | 5.16      | window action                   | `ToggleFullscreen`                                      |
 |  B  |          | 5.17      | window action                   | `Decorate`                                              |
 |  B  |          | 5.18      | window action                   | `Undecorate`                                            |
 |  C  |          | 5.19      | window action                   | `SendToDesktop`                                         |
-|  A  |          | 5.20      | window action                   | `Move`                                                  |
-|  A  |          | 5.21      | window action                   | `Resize`                                                |
+|  A  | complete | 5.20      | window action                   | `Move`                                                  |
+|  A  | complete | 5.21      | window action                   | `Resize`                                                |
 |  B  |          | 5.22      | window action                   | `MoveResizeTo`                                          |
 |  B  |          | 5.23      | window action                   | `MoveRelative`                                          |
 |  B  |          | 5.24      | window action                   | `ResizeRelative`                                        |
@@ -204,7 +204,7 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 6.2.7     | border colors                   | `window.inactive.client.color`                          |
 |  B  |          | 6.2.8     | border colors                   | `menu.border.color`                                     |
 |  A  |          | 6.2.9     | border colors                   | `osd.border.color`                                      |
-|  A  |          | 6.3.1     | titlebar colors                 | `window.active.label.text.color`                        |
+|  A  | complete | 6.3.1     | titlebar colors                 | `window.active.label.text.color`                        |
 |  A  |          | 6.3.2     | titlebar colors                 | `window.inactive.label.text.color`                      |
 |  A  | complete | 6.3.3     | titlebar colors                 | `window.active.button.unpressed.image.color`            |
 |  A  |          | 6.3.4     | titlebar colors                 | `window.active.button.pressed.image.color`              |

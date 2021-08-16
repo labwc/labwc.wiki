@@ -1,14 +1,10 @@
 | Status   | Reference | Category                        | Description                                             | Comment
 | -------- | --------- | ------------------------------- | ------------------------------------------------------- | -------
-|          | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
-|          | 1.14      | general                         | Support on-screen display (osd)                         |
+| partial  | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
 |          | 1.15      | general                         | Support libinput configuration                          |
 |          | 1.16      | general                         | Support drag-n-drop                                     |
-|          | 1.17      | general                         | Support foreign-toplevel protocol                       |
+| partial  | 1.17      | general                         | Support foreign-toplevel protocol                       |
 |          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
-|          | 2.3.2     | placement                       | `center`                                                |
-| partial  | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           | Title not yet supported, but this variable sets title height
-|          | 2.8.3     | keyboard                        | `keybind`                                               |
 |          | 2.9.2     | mouse                           | `doubleClickTime`                                       |
 |          | 2.9.3     | mouse                           | `context`                                               |
 |          | 3.2.1     | mouse binding                   | `context.name`                                          |
@@ -30,9 +26,6 @@
 |          | 5.2       | window action                   | `Raise`                                                 |
 |          | 5.7       | window action                   | `Iconify`                                               |
 |          | 5.8       | window action                   | `Close`                                                 |
-|          | 5.13      | window action                   | `ToggleMaximize`                                        |
-|          | 5.20      | window action                   | `Move`                                                  |
-|          | 5.21      | window action                   | `Resize`                                                |
 |          | 6.1.2     | geometry                        | `menu.border.width`                                     |
 |          | 6.1.3     | geometry                        | `menu.separator.width`                                  |
 |          | 6.1.6     | geometry                        | `osd.border.width`                                      |
@@ -41,7 +34,6 @@
 |          | 6.2.3     | border colors                   | `window.inactive.border.color`                          |
 |          | 6.2.5     | border colors                   | `border.color`                                          |
 |          | 6.2.9     | border colors                   | `osd.border.color`                                      |
-|          | 6.3.1     | titlebar colors                 | `window.active.label.text.color`                        |
 |          | 6.3.2     | titlebar colors                 | `window.inactive.label.text.color`                      |
 |          | 6.3.4     | titlebar colors                 | `window.active.button.pressed.image.color`              |
 |          | 6.3.6     | titlebar colors                 | `window.active.button.hover.image.color`                |

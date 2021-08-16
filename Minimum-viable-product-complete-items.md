@@ -13,7 +13,11 @@
 | complete | 1.11      | general                         | Support damage tracking to reduce CPU usage             |
 | complete | 1.12      | general                         | Support wlr-output-management protocol                  |
 | complete | 1.13      | general                         | Support HiDPI                                           |
+| complete | 1.14      | general                         | Support on-screen display (osd)                         |
+| complete | 2.3.2     | placement                       | `center`                                                | No config - just do it
 | complete | 2.4.1     | theme                           | `name`                                                  |
+| complete | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           |
+| complete | 2.8.3     | keyboard                        | `keybind`                                               |
 | complete | 3.1.1     | keyboard keybind                | `key`                                                   |
 | complete | 3.1.2     | keyboard keybind                | `action.name`                                           |
 | complete | 3.1.3     | keyboard keybind                | `action.menu`                                           |
@@ -23,7 +27,11 @@
 | complete | 4.3       | global action                   | `NextWindow`                                            |
 | complete | 4.12      | global action                   | `Reconfigure`                                           |
 | complete | 4.14      | global action                   | `Exit`                                                  |
+| complete | 5.13      | window action                   | `ToggleMaximize`                                        |
+| complete | 5.20      | window action                   | `Move`                                                  |
+| complete | 5.21      | window action                   | `Resize`                                                |
 | complete | 6.1.1     | geometry                        | `border.width`                                          |
+| complete | 6.3.1     | titlebar colors                 | `window.active.label.text.color`                        |
 | complete | 6.3.3     | titlebar colors                 | `window.active.button.unpressed.image.color`            |
 | complete | 6.3.11    | titlebar colors                 | `window.inactive.button.unpressed.image.color`          |
 | complete | 6.4.1     | active window textures          | `window.active.title.bg`                                |
