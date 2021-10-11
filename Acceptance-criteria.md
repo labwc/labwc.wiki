@@ -82,9 +82,9 @@ Acceptance criteria items are categorised as follows:
 |  C  |          | 2.8.2     | keyboard                        | `chainQuitKey`                                          |
 |  A  | complete | 2.8.3     | keyboard                        | `keybind`                                               |
 |  C  |          | 2.9.1     | mouse                           | `dragThreshold`                                         |
-|  A  |          | 2.9.2     | mouse                           | `doubleClickTime`                                       |
+|  A  | complete | 2.9.2     | mouse                           | `doubleClickTime`                                       |
 |  C  |          | 2.9.3     | mouse                           | `screenEdgeWarpTime`                                    |
-|  A  |          | 2.9.3     | mouse                           | `context`                                               |
+|  A  | partial  | 2.9.3     | mouse                           | `context`                                               |
 |  C  |          | 2.10.1    | margins                         |                                                         |
 |  B  |          | 2.11.1    | menu                            | `hideDelay`                                             |
 |  C  |          | 2.11.2    | menu                            | `middle`                                                |
@@ -98,14 +98,14 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 3.1.3     | keyboard keybind                | `action.menu`                                           |
 |  A  | complete | 3.1.4     | keyboard keybind                | Support modifier keys                                   |
 |  C  |          | 3.1.5     | keyboard keybind                | Support key chains                                      |
-|  A  |          | 3.2.1     | mouse binding                   | `context.name`                                          |
-|  A  |          | 3.2.2     | mouse binding                   | `mousebind.button`                                      |
-|  A  |          | 3.2.3     | mouse binding                   | `mousebind.action`                                      |
+|  A  | complete | 3.2.1     | mouse binding                   | `context.name`                                          |
+|  A  | complete | 3.2.2     | mouse binding                   | `mousebind.button`                                      |
+|  A  | complete | 3.2.3     | mouse binding                   | `mousebind.action`                                      |
 |  B  |          | 3.3.1     | mouse context                   | `Frame`                                                 |
 |  B  |          | 3.3.2     | mouse context                   | `Client`                                                |
 |  B  |          | 3.3.3     | mouse context                   | `Desktop`                                               |
 |  B  |          | 3.3.4     | mouse context                   | `Root`                                                  |
-|  A  |          | 3.3.5     | mouse context                   | `Titlebar`                                              |
+|  A  | complete | 3.3.5     | mouse context                   | `Titlebar`                                              |
 |  B  |          | 3.3.6     | mouse context                   | `Top`                                                   |
 |  B  |          | 3.3.7     | mouse context                   | `Bottom`                                                |
 |  B  |          | 3.3.8     | mouse context                   | `Left`                                                  |
@@ -121,8 +121,8 @@ Acceptance criteria items are categorised as follows:
 |  C  |          | 3.3.18    | mouse context                   | `AllDesktops`                                           |
 |  C  |          | 3.3.19    | mouse context                   | `Shade`                                                 |
 |  C  |          | 3.3.20    | mouse context                   | `Moveresize`                                            |
-|  A  |          | 3.4.1     | mouse button                    | `Left`                                                  |
-|  A  |          | 3.4.1     | mouse button                    | `Right`                                                 |
+|  A  | complete | 3.4.1     | mouse button                    | `Left`                                                  |
+|  A  | complete | 3.4.1     | mouse button                    | `Right`                                                 |
 |  B  |          | 3.4.1     | mouse button                    | `Middle`                                                |
 |  A  |          | 3.4.1     | mouse button                    | `Up` (scroll)                                           |
 |  A  |          | 3.4.1     | mouse button                    | `Down` (scroll)                                         |
@@ -153,8 +153,8 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 5.4       | window action                   | `RaiseLower`                                            |
 |  B  |          | 5.5       | window action                   | `UnFocus`                                               |
 |  B  |          | 5.6       | window action                   | `FocusToBottom`                                         |
-|  A  |          | 5.7       | window action                   | `Iconify`                                               |
-|  A  |          | 5.8       | window action                   | `Close`                                                 |
+|  A  | complete | 5.7       | window action                   | `Iconify`                                               |
+|  A  | complete | 5.8       | window action                   | `Close`                                                 |
 |  B  |          | 5.9       | window action                   | `ToggleShade`                                           |
 |  B  |          | 5.10      | window action                   | `Shade`                                                 |
 |  B  |          | 5.11      | window action                   | `Unshade`                                               |
@@ -162,7 +162,7 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 5.13      | window action                   | `ToggleMaximize`                                        |
 |  B  |          | 5.14      | window action                   | `Maximize`                                              |
 |  B  |          | 5.15      | window action                   | `Unmaximize`                                            |
-|  B  |          | 5.16      | window action                   | `ToggleFullscreen`                                      |
+|  B  | complete | 5.16      | window action                   | `ToggleFullscreen`                                      |
 |  B  |          | 5.17      | window action                   | `Decorate`                                              |
 |  B  |          | 5.18      | window action                   | `Undecorate`                                            |
 |  C  |          | 5.19      | window action                   | `SendToDesktop`                                         |
@@ -187,7 +187,7 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 6.1.4     | geometry                        | `menu.separator.padding.width`                          |
 |  B  |          | 6.1.5     | geometry                        | `menu.separator.padding.height`                         |
 |  A  |          | 6.1.6     | geometry                        | `osd.border.width`                                      |
-|  C  |          | 6.1.7     | geometry                        | `window.client.padding.width`                           | Cannot see the point in padding between client surface and title/handle/border
+|  C  |          | 6.1.7     | geometry                        | `window.client.padding.width`                           | No need to pad between client surface and title/handle/border
 |  C  |          | 6.1.8     | geometry                        | `window.client.padding.height`                          | Ditto
 |  A  |          | 6.1.9     | geometry                        | `window.handle.width`                                   |
 |  B  |          | 6.1.10    | geometry                        | `padding.width`                                         |
@@ -195,11 +195,11 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 6.1.12    | geometry                        | `menu.overlap.x`                                        |
 |  B  |          | 6.1.13    | geometry                        | `menu.overlap.y`                                        |
 |  B  |          | 6.1.14    | geometry                        | `menu.overlap`                                          |
-|  A  |          | 6.2.1     | border colors                   | `window.active.border.color`                            |
+|  A  | complete | 6.2.1     | border colors                   | `window.active.border.color`                            |
 |  B  |          | 6.2.2     | border colors                   | `window.active.title.separator.color`                   |
-|  A  |          | 6.2.3     | border colors                   | `window.inactive.border.color`                          |
+|  A  | complete | 6.2.3     | border colors                   | `window.inactive.border.color`                          |
 |  B  |          | 6.2.4     | border colors                   | `window.inactive.title.separator.color`                 |
-|  A  |          | 6.2.5     | border colors                   | `border.color`                                          |
+|  A  | complete | 6.2.5     | border colors                   | `border.color`                                          |
 |  B  |          | 6.2.6     | border colors                   | `window.active.client.color`                            |
 |  B  |          | 6.2.7     | border colors                   | `window.inactive.client.color`                          |
 |  B  |          | 6.2.8     | border colors                   | `menu.border.color`                                     |
@@ -257,11 +257,11 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 6.9.3     | menu textures                   | `menu.title.bg`                                         |
 |  A  |          | 6.10.1    | osd textures                    | `osd.bg`                                                |
 |  B  |          | 6.10.2    | osd textures                    | `osd.label.bg`                                          |
-|  B  |          | 6.10.3    | osd textures                    | `osd.hilight.bg`                                        |
-|  B  |          | 6.10.4    | osd textures                    | `osd.unhilight.bg`                                      |
+|  C  |          | 6.10.3    | osd textures                    | `osd.hilight.bg`                                        | for desktop osd only
+|  C  |          | 6.10.4    | osd textures                    | `osd.unhilight.bg`                                      | for desktop osd only
 |  B  |          | 6.11.1    | osd colors                      | `osd.label.text.color`                                  |
-|  A  |          | 6.11.2    | osd colors                      | `osd.hilight.bg.color`                                  |
-|  A  |          | 6.11.3    | osd colors                      | `osd.unhilight.bg.color`                                |
+|  C  |          | 6.11.2    | osd colors                      | `osd.hilight.bg.color`                                  | for desktop osd only
+|  C  |          | 6.11.3    | osd colors                      | `osd.unhilight.bg.color`                                | for desktop osd only
 |  B  |          | 6.12.1    | text justification              | `window.label.text.justify`                             |
 |  B  |          | 6.12.2    | text justification              | `menu.title.text.justify`                               |
 |  C  |          | 6.13.1    | text shadows                    | `window.active.label.text.font`                         |

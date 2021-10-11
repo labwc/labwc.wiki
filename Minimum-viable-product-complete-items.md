@@ -18,19 +18,31 @@
 | complete | 2.4.1     | theme                           | `name`                                                  |
 | complete | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           |
 | complete | 2.8.3     | keyboard                        | `keybind`                                               |
+| complete | 2.9.2     | mouse                           | `doubleClickTime`                                       |
 | complete | 3.1.1     | keyboard keybind                | `key`                                                   |
 | complete | 3.1.2     | keyboard keybind                | `action.name`                                           |
 | complete | 3.1.3     | keyboard keybind                | `action.menu`                                           |
 | complete | 3.1.4     | keyboard keybind                | Support modifier keys                                   |
+| complete | 3.2.1     | mouse binding                   | `context.name`                                          |
+| complete | 3.2.2     | mouse binding                   | `mousebind.button`                                      |
+| complete | 3.2.3     | mouse binding                   | `mousebind.action`                                      |
+| complete | 3.3.5     | mouse context                   | `Titlebar`                                              |
+| complete | 3.4.1     | mouse button                    | `Left`                                                  |
+| complete | 3.4.1     | mouse button                    | `Right`                                                 |
 | complete | 4.1       | global action                   | `Execute`                                               |
 | complete | 4.2       | global action                   | `ShowMenu`                                              |
 | complete | 4.3       | global action                   | `NextWindow`                                            |
 | complete | 4.12      | global action                   | `Reconfigure`                                           |
 | complete | 4.14      | global action                   | `Exit`                                                  |
+| complete | 5.7       | window action                   | `Iconify`                                               |
+| complete | 5.8       | window action                   | `Close`                                                 |
 | complete | 5.13      | window action                   | `ToggleMaximize`                                        |
 | complete | 5.20      | window action                   | `Move`                                                  |
 | complete | 5.21      | window action                   | `Resize`                                                |
 | complete | 6.1.1     | geometry                        | `border.width`                                          |
+| complete | 6.2.1     | border colors                   | `window.active.border.color`                            |
+| complete | 6.2.3     | border colors                   | `window.inactive.border.color`                          |
+| complete | 6.2.5     | border colors                   | `border.color`                                          |
 | complete | 6.3.1     | titlebar colors                 | `window.active.label.text.color`                        |
 | complete | 6.3.3     | titlebar colors                 | `window.active.button.unpressed.image.color`            |
 | complete | 6.3.11    | titlebar colors                 | `window.inactive.button.unpressed.image.color`          |
