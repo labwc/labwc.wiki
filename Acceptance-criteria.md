@@ -42,8 +42,8 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 1.12      | general                         | Support wlr-output-management protocol                  |
 |  A  | complete | 1.13      | general                         | Support HiDPI                                           |
 |  A  | complete | 1.14      | general                         | Support on-screen display (osd)                         |
-|  A  |          | 1.15      | general                         | Support libinput configuration                          |
-|  A  |          | 1.16      | general                         | Support drag-n-drop                                     |
+|  A  | partial  | 1.15      | general                         | Support libinput configuration                          |
+|  A  | complete | 1.16      | general                         | Support drag-n-drop                                     |
 |  A  | partial  | 1.17      | general                         | Support foreign-toplevel protocol                       |
 |  B  |          | 2.1.1     | resistance                      | `strength`                                              |
 |  A  |          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |

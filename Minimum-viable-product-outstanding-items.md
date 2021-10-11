@@ -1,8 +1,7 @@
 | Status   | Reference | Category                        | Description                                             | Comment
 | -------- | --------- | ------------------------------- | ------------------------------------------------------- | -------
 | partial  | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
-|          | 1.15      | general                         | Support libinput configuration                          |
-|          | 1.16      | general                         | Support drag-n-drop                                     |
+| partial  | 1.15      | general                         | Support libinput configuration                          |
 | partial  | 1.17      | general                         | Support foreign-toplevel protocol                       |
 |          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
 | partial  | 2.9.3     | mouse                           | `context`                                               |
@@ -31,6 +30,4 @@
 |          | 6.8.1     | menu colors                     | `menu.title.text.color`                                 |
 |          | 6.8.6     | menu colors                     | `menu.separator.color`                                  |
 |          | 6.10.1    | osd textures                    | `osd.bg`                                                |
-|          | 6.11.2    | osd colors                      | `osd.hilight.bg.color`                                  |
-|          | 6.11.3    | osd colors                      | `osd.unhilight.bg.color`                                |
 |          | 7.3       | menu separator                  | `label`                                                 |

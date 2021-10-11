@@ -14,6 +14,7 @@
 | complete | 1.12      | general                         | Support wlr-output-management protocol                  |
 | complete | 1.13      | general                         | Support HiDPI                                           |
 | complete | 1.14      | general                         | Support on-screen display (osd)                         |
+| complete | 1.16      | general                         | Support drag-n-drop                                     |
 | complete | 2.3.2     | placement                       | `center`                                                | No config - just do it
 | complete | 2.4.1     | theme                           | `name`                                                  |
 | complete | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           |
