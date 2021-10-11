@@ -10,13 +10,12 @@
 - Implement window constraints (does this work for pop-ups? - e.g. long drop down list)
 - keybinds: add alt+arrows to default keybinds & alt+a
 - cursor: move click+double-click actions to ssd.c
-- g/ssd_part_type/ssd_type/
-- desktop: should we call it ssd_type rather than view_area
-- Only use one **texture pointer in ssd.c
+- `g/ssd_part_type/ssd_type/`
+- desktop: should we call it `ssd_type` rather than `view_area`
+- Only use one `**texture` pointer in ssd.c
 - Do the same for buttons as we did for corners
 - Also sort out button background
-- Add <core><gap>
-- Arrange views to reflect usable_area
+- Arrange views to reflect `usable_area`
 - Support layers popup
 - Adjust view if bigger than screen (e.g. when running under sway, or if an application has been run on a big screen previously)
 - Interact with waybar on second screen
