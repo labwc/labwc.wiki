@@ -15,6 +15,7 @@
 | complete | 1.13      | general                         | Support HiDPI                                           |
 | complete | 1.14      | general                         | Support on-screen display (osd)                         |
 | complete | 1.16      | general                         | Support drag-n-drop                                     |
+| complete | 1.17      | general                         | Support foreign-toplevel protocol                       |
 | complete | 2.3.2     | placement                       | `center`                                                | No config - just do it
 | complete | 2.4.1     | theme                           | `name`                                                  |
 | complete | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           |
@@ -53,6 +54,8 @@
 | complete | 6.8.4     | menu colors                     | `menu.items.active.text.color`                          |
 | complete | 6.9.1     | menu textures                   | `menu.items.bg`                                         |
 | complete | 6.9.2     | menu textures                   | `menu.items.active.bg`                                  |
+| complete | 6.10.1    | osd textures                    | `osd.bg`                                                | we only set the color
+| complete | 6.11.1    | osd colors                      | `osd.label.text.color`                                  |
 | complete | 7.1.1     | menu                            | `id`                                                    |
 | complete | 7.2.1     | menu item                       | `label`                                                 |
 | complete | 7.2.3     | menu item                       | `action`                                                |

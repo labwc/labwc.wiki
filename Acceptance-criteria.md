@@ -44,7 +44,7 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 1.14      | general                         | Support on-screen display (osd)                         |
 |  A  | partial  | 1.15      | general                         | Support libinput configuration                          |
 |  A  | complete | 1.16      | general                         | Support drag-n-drop                                     |
-|  A  | partial  | 1.17      | general                         | Support foreign-toplevel protocol                       |
+|  A  | complete | 1.17      | general                         | Support foreign-toplevel protocol                       |
 |  B  |          | 2.1.1     | resistance                      | `strength`                                              |
 |  A  |          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
 |  C  |          | 2.2.1     | focus                           | `focusNew`                                              |
@@ -255,11 +255,11 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 6.9.1     | menu textures                   | `menu.items.bg`                                         |
 |  A  | complete | 6.9.2     | menu textures                   | `menu.items.active.bg`                                  |
 |  B  |          | 6.9.3     | menu textures                   | `menu.title.bg`                                         |
-|  A  |          | 6.10.1    | osd textures                    | `osd.bg`                                                |
-|  B  |          | 6.10.2    | osd textures                    | `osd.label.bg`                                          |
+|  A  | complete | 6.10.1    | osd textures                    | `osd.bg`                                                | we only set the color
+|  C  |          | 6.10.2    | osd textures                    | `osd.label.bg`                                          |
 |  C  |          | 6.10.3    | osd textures                    | `osd.hilight.bg`                                        | for desktop osd only
 |  C  |          | 6.10.4    | osd textures                    | `osd.unhilight.bg`                                      | for desktop osd only
-|  B  |          | 6.11.1    | osd colors                      | `osd.label.text.color`                                  |
+|  A  | complete | 6.11.1    | osd colors                      | `osd.label.text.color`                                  |
 |  C  |          | 6.11.2    | osd colors                      | `osd.hilight.bg.color`                                  | for desktop osd only
 |  C  |          | 6.11.3    | osd colors                      | `osd.unhilight.bg.color`                                | for desktop osd only
 |  B  |          | 6.12.1    | text justification              | `window.label.text.justify`                             |

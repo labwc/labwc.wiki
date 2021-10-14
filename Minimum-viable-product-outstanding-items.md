@@ -2,7 +2,6 @@
 | -------- | --------- | ------------------------------- | ------------------------------------------------------- | -------
 | partial  | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
 | partial  | 1.15      | general                         | Support libinput configuration                          |
-| partial  | 1.17      | general                         | Support foreign-toplevel protocol                       |
 |          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
 | partial  | 2.9.3     | mouse                           | `context`                                               |
 |          | 3.3.15    | mouse context                   | `Iconfiy`                                               |
@@ -29,5 +28,4 @@
 |          | 6.5.3     | inactive window textures        | `window.inactive.handle.bg`                             |
 |          | 6.8.1     | menu colors                     | `menu.title.text.color`                                 |
 |          | 6.8.6     | menu colors                     | `menu.separator.color`                                  |
-|          | 6.10.1    | osd textures                    | `osd.bg`                                                |
 |          | 7.3       | menu separator                  | `label`                                                 |
