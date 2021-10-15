@@ -205,7 +205,7 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 6.2.8     | border colors                   | `menu.border.color`                                     |
 |  A  |          | 6.2.9     | border colors                   | `osd.border.color`                                      |
 |  A  | complete | 6.3.1     | titlebar colors                 | `window.active.label.text.color`                        |
-|  A  |          | 6.3.2     | titlebar colors                 | `window.inactive.label.text.color`                      |
+|  A  | complete | 6.3.2     | titlebar colors                 | `window.inactive.label.text.color`                      |
 |  A  | complete | 6.3.3     | titlebar colors                 | `window.active.button.unpressed.image.color`            |
 |  A  |          | 6.3.4     | titlebar colors                 | `window.active.button.pressed.image.color`              |
 |  B  |          | 6.3.5     | titlebar colors                 | `window.active.button.disabled.image.color`             |

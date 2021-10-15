@@ -46,6 +46,7 @@
 | complete | 6.2.3     | border colors                   | `window.inactive.border.color`                          |
 | complete | 6.2.5     | border colors                   | `border.color`                                          |
 | complete | 6.3.1     | titlebar colors                 | `window.active.label.text.color`                        |
+| complete | 6.3.2     | titlebar colors                 | `window.inactive.label.text.color`                      |
 | complete | 6.3.3     | titlebar colors                 | `window.active.button.unpressed.image.color`            |
 | complete | 6.3.11    | titlebar colors                 | `window.inactive.button.unpressed.image.color`          |
 | complete | 6.4.1     | active window textures          | `window.active.title.bg`                                |

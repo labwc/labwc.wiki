@@ -1,4 +1,3 @@
-- Add inactive title (different color)
 - cursor.c:
    - Read all `<mousebind>` elements in AC and make `cursor_button()` more generic
    - Trigger button action on release rather than press

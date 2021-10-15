@@ -20,7 +20,6 @@
 |          | 6.1.6     | geometry                        | `osd.border.width`                                      |
 |          | 6.1.9     | geometry                        | `window.handle.width`                                   |
 |          | 6.2.9     | border colors                   | `osd.border.color`                                      |
-|          | 6.3.2     | titlebar colors                 | `window.inactive.label.text.color`                      |
 |          | 6.3.4     | titlebar colors                 | `window.active.button.pressed.image.color`              |
 |          | 6.3.6     | titlebar colors                 | `window.active.button.hover.image.color`                |
 |          | 6.3.12    | titlebar colors                 | `window.inactive.button.pressed.image.color`            |
