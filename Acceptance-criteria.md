@@ -171,7 +171,7 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 5.22      | window action                   | `MoveResizeTo`                                          |
 |  B  |          | 5.23      | window action                   | `MoveRelative`                                          |
 |  B  |          | 5.24      | window action                   | `ResizeRelative`                                        |
-|  B  |          | 5.25      | window action                   | `MoveToEdge`                                            |
+|  B  | complete | 5.25      | window action                   | `MoveToEdge`                                            |
 |  B  |          | 5.26      | window action                   | `GrowToEdge`                                            |
 |  B  |          | 5.27      | window action                   | `GrowToFill`                                            |
 |  B  |          | 5.28      | window action                   | `ShrinkToEdge`                                          |
@@ -262,7 +262,7 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 6.11.1    | osd colors                      | `osd.label.text.color`                                  |
 |  C  |          | 6.11.2    | osd colors                      | `osd.hilight.bg.color`                                  | for desktop osd only
 |  C  |          | 6.11.3    | osd colors                      | `osd.unhilight.bg.color`                                | for desktop osd only
-|  B  |          | 6.12.1    | text justification              | `window.label.text.justify`                             |
+|  B  | complete | 6.12.1    | text justification              | `window.label.text.justify`                             |
 |  B  |          | 6.12.2    | text justification              | `menu.title.text.justify`                               |
 |  C  |          | 6.13.1    | text shadows                    | `window.active.label.text.font`                         |
 |  C  |          | 6.13.2    | text shadows                    | `window.inactive.label.text.font`                       |
@@ -280,4 +280,5 @@ Acceptance criteria items are categorised as follows:
 |  A  |          | 7.3       | menu separator                  | `label`                                                 |
 |  A  | complete | 8.1       | extra                           | Support rounded top window corners                      | rc.xml `<theme><cornerRadius>`
 |  B  |          | 8.2       | extra                           | Support png buttons                                     |
+|  B  | complete | 8.3       | extra                           | `SnapToEdge` action                                     | Similar to 5.12 `GrowToEdge`
 

@@ -2,7 +2,7 @@
    - Read all `<mousebind>` elements in AC and make `cursor_button()` more generic
    - Trigger button action on release rather than press
 - output.c:
-   - Remove buttons calcs
+   - Move buttons calcs from output.c to ssd.c
    - Make 'mouseover' box to be bigger than icon itself
 - Implement foreign-toplevel-handle-leave/enter
 - menu.c:
