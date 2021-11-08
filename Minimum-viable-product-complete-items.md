@@ -14,8 +14,10 @@
 | complete | 1.12      | general                         | Support wlr-output-management protocol                  |
 | complete | 1.13      | general                         | Support HiDPI                                           |
 | complete | 1.14      | general                         | Support on-screen display (osd)                         |
+| complete | 1.15      | general                         | Support libinput configuration                          |
 | complete | 1.16      | general                         | Support drag-n-drop                                     |
 | complete | 1.17      | general                         | Support foreign-toplevel protocol                       |
+| complete | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
 | complete | 2.3.2     | placement                       | `center`                                                | No config - just do it
 | complete | 2.4.1     | theme                           | `name`                                                  |
 | complete | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           |
@@ -29,8 +31,14 @@
 | complete | 3.2.2     | mouse binding                   | `mousebind.button`                                      |
 | complete | 3.2.3     | mouse binding                   | `mousebind.action`                                      |
 | complete | 3.3.5     | mouse context                   | `Titlebar`                                              |
+| complete | 3.3.15    | mouse context                   | `Iconfiy`                                               |
+| complete | 3.3.16    | mouse context                   | `Maximize`                                              |
+| complete | 3.3.17    | mouse context                   | `Close`                                                 |
 | complete | 3.4.1     | mouse button                    | `Left`                                                  |
 | complete | 3.4.1     | mouse button                    | `Right`                                                 |
+| complete | 3.5.1     | mouse event                     | `Press`                                                 |
+| complete | 3.5.2     | mouse event                     | `Click`                                                 |
+| complete | 3.5.3     | mouse event                     | `DoubleClick`                                           |
 | complete | 4.1       | global action                   | `Execute`                                               |
 | complete | 4.2       | global action                   | `ShowMenu`                                              |
 | complete | 4.3       | global action                   | `NextWindow`                                            |

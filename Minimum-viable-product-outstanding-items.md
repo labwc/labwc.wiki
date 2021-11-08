@@ -1,17 +1,7 @@
 | Status   | Reference | Category                        | Description                                             | Comment
 | -------- | --------- | ------------------------------- | ------------------------------------------------------- | -------
 | partial  | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
-| partial  | 1.15      | general                         | Support libinput configuration                          |
-|          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
 | partial  | 2.9.3     | mouse                           | `context`                                               |
-|          | 3.3.15    | mouse context                   | `Iconfiy`                                               |
-|          | 3.3.16    | mouse context                   | `Maximize`                                              |
-|          | 3.3.17    | mouse context                   | `Close`                                                 |
-|          | 3.4.1     | mouse button                    | `Up` (scroll)                                           |
-|          | 3.4.1     | mouse button                    | `Down` (scroll)                                         |
-|          | 3.5.1     | mouse event                     | `Press`                                                 |
-|          | 3.5.2     | mouse event                     | `Click`                                                 |
-|          | 3.5.3     | mouse event                     | `DoubleClick`                                           |
 |          | 3.5.4     | mouse event                     | `Release`                                               |
 |          | 5.1       | window action                   | `Focus`                                                 |
 |          | 5.2       | window action                   | `Raise`                                                 |

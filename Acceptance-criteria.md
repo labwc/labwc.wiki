@@ -42,11 +42,11 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 1.12      | general                         | Support wlr-output-management protocol                  |
 |  A  | complete | 1.13      | general                         | Support HiDPI                                           |
 |  A  | complete | 1.14      | general                         | Support on-screen display (osd)                         |
-|  A  | partial  | 1.15      | general                         | Support libinput configuration                          |
+|  A  | complete | 1.15      | general                         | Support libinput configuration                          |
 |  A  | complete | 1.16      | general                         | Support drag-n-drop                                     |
 |  A  | complete | 1.17      | general                         | Support foreign-toplevel protocol                       |
 |  B  |          | 2.1.1     | resistance                      | `strength`                                              |
-|  A  |          | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
+|  A  | complete | 2.1.2     | resistance                      | `screen_edge_strength`                                  |
 |  C  |          | 2.2.1     | focus                           | `focusNew`                                              |
 |  C  |          | 2.2.2     | focus                           | `focusLast`                                             |
 |  B  | complete | 2.2.3     | focus                           | `followMouse`                                           |
@@ -115,20 +115,20 @@ Acceptance criteria items are categorised as follows:
 |  B  |          | 3.3.12    | mouse context                   | `BLCorner`                                              |
 |  B  |          | 3.3.13    | mouse context                   | `BRCorner`                                              |
 |  B  |          | 3.3.14    | mouse context                   | `Icon`                                                  |
-|  A  |          | 3.3.15    | mouse context                   | `Iconfiy`                                               |
-|  A  |          | 3.3.16    | mouse context                   | `Maximize`                                              |
-|  A  |          | 3.3.17    | mouse context                   | `Close`                                                 |
+|  A  | complete | 3.3.15    | mouse context                   | `Iconfiy`                                               |
+|  A  | complete | 3.3.16    | mouse context                   | `Maximize`                                              |
+|  A  | complete | 3.3.17    | mouse context                   | `Close`                                                 |
 |  C  |          | 3.3.18    | mouse context                   | `AllDesktops`                                           |
 |  C  |          | 3.3.19    | mouse context                   | `Shade`                                                 |
 |  C  |          | 3.3.20    | mouse context                   | `Moveresize`                                            |
 |  A  | complete | 3.4.1     | mouse button                    | `Left`                                                  |
 |  A  | complete | 3.4.1     | mouse button                    | `Right`                                                 |
 |  B  |          | 3.4.1     | mouse button                    | `Middle`                                                |
-|  A  |          | 3.4.1     | mouse button                    | `Up` (scroll)                                           |
-|  A  |          | 3.4.1     | mouse button                    | `Down` (scroll)                                         |
-|  A  |          | 3.5.1     | mouse event                     | `Press`                                                 |
-|  A  |          | 3.5.2     | mouse event                     | `Click`                                                 |
-|  A  |          | 3.5.3     | mouse event                     | `DoubleClick`                                           |
+|  B  |          | 3.4.1     | mouse button                    | `Up` (scroll)                                           |
+|  B  |          | 3.4.1     | mouse button                    | `Down` (scroll)                                         |
+|  A  | complete | 3.5.1     | mouse event                     | `Press`                                                 |
+|  A  | complete | 3.5.2     | mouse event                     | `Click`                                                 |
+|  A  | complete | 3.5.3     | mouse event                     | `DoubleClick`                                           |
 |  A  |          | 3.5.4     | mouse event                     | `Release`                                               |
 |  B  |          | 3.5.5     | mouse event                     | `Drag`                                                  |
 |  A  | complete | 4.1       | global action                   | `Execute`                                               |
@@ -192,8 +192,8 @@ Acceptance criteria items are categorised as follows:
 |  A  |          | 6.1.9     | geometry                        | `window.handle.width`                                   |
 |  B  |          | 6.1.10    | geometry                        | `padding.width`                                         |
 |  B  |          | 6.1.11    | geometry                        | `padding.height`                                        |
-|  B  |          | 6.1.12    | geometry                        | `menu.overlap.x`                                        |
-|  B  |          | 6.1.13    | geometry                        | `menu.overlap.y`                                        |
+|  B  | complete | 6.1.12    | geometry                        | `menu.overlap.x`                                        |
+|  B  | complete | 6.1.13    | geometry                        | `menu.overlap.y`                                        |
 |  B  |          | 6.1.14    | geometry                        | `menu.overlap`                                          |
 |  A  | complete | 6.2.1     | border colors                   | `window.active.border.color`                            |
 |  B  |          | 6.2.2     | border colors                   | `window.active.title.separator.color`                   |
