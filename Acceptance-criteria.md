@@ -84,7 +84,7 @@ Acceptance criteria items are categorised as follows:
 |  C  |          | 2.9.1     | mouse                           | `dragThreshold`                                         |
 |  A  | complete | 2.9.2     | mouse                           | `doubleClickTime`                                       |
 |  C  |          | 2.9.3     | mouse                           | `screenEdgeWarpTime`                                    |
-|  A  | partial  | 2.9.3     | mouse                           | `context`                                               |
+|  A  | complete | 2.9.3     | mouse                           | `context`                                               |
 |  C  |          | 2.10.1    | margins                         |                                                         |
 |  B  |          | 2.11.1    | menu                            | `hideDelay`                                             |
 |  C  |          | 2.11.2    | menu                            | `middle`                                                |
@@ -101,19 +101,19 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 3.2.1     | mouse binding                   | `context.name`                                          |
 |  A  | complete | 3.2.2     | mouse binding                   | `mousebind.button`                                      |
 |  A  | complete | 3.2.3     | mouse binding                   | `mousebind.action`                                      |
-|  B  |          | 3.3.1     | mouse context                   | `Frame`                                                 |
-|  B  |          | 3.3.2     | mouse context                   | `Client`                                                |
-|  B  |          | 3.3.3     | mouse context                   | `Desktop`                                               |
-|  B  |          | 3.3.4     | mouse context                   | `Root`                                                  |
+|  B  | complete | 3.3.1     | mouse context                   | `Frame`                                                 |
+|  B  | complete | 3.3.2     | mouse context                   | `Client`                                                |
+|  B  | complete | 3.3.3     | mouse context                   | `Desktop`                                               |
+|  B  | complete | 3.3.4     | mouse context                   | `Root`                                                  |
 |  A  | complete | 3.3.5     | mouse context                   | `Titlebar`                                              |
-|  B  |          | 3.3.6     | mouse context                   | `Top`                                                   |
-|  B  |          | 3.3.7     | mouse context                   | `Bottom`                                                |
-|  B  |          | 3.3.8     | mouse context                   | `Left`                                                  |
-|  B  |          | 3.3.9     | mouse context                   | `Right`                                                 |
-|  B  |          | 3.3.10    | mouse context                   | `TLCorner`                                              |
-|  B  |          | 3.3.11    | mouse context                   | `TRCorner`                                              |
-|  B  |          | 3.3.12    | mouse context                   | `BLCorner`                                              |
-|  B  |          | 3.3.13    | mouse context                   | `BRCorner`                                              |
+|  B  | complete | 3.3.6     | mouse context                   | `Top`                                                   |
+|  B  | complete | 3.3.7     | mouse context                   | `Bottom`                                                |
+|  B  | complete | 3.3.8     | mouse context                   | `Left`                                                  |
+|  B  | complete | 3.3.9     | mouse context                   | `Right`                                                 |
+|  B  | complete | 3.3.10    | mouse context                   | `TLCorner`                                              |
+|  B  | complete | 3.3.11    | mouse context                   | `TRCorner`                                              |
+|  B  | compete  | 3.3.12    | mouse context                   | `BLCorner`                                              |
+|  B  | complete | 3.3.13    | mouse context                   | `BRCorner`                                              |
 |  B  |          | 3.3.14    | mouse context                   | `Icon`                                                  |
 |  A  | complete | 3.3.15    | mouse context                   | `Iconfiy`                                               |
 |  A  | complete | 3.3.16    | mouse context                   | `Maximize`                                              |
@@ -147,8 +147,8 @@ Acceptance criteria items are categorised as follows:
 |  A  | complete | 4.14      | global action                   | `Exit`                                                  |
 |  B  |          | 4.15      | global action                   | `SessionLogout`                                         |
 |  C  |          | 4.16      | global action                   | `Debug`                                                 |
-|  A  |          | 5.1       | window action                   | `Focus`                                                 |
-|  A  |          | 5.2       | window action                   | `Raise`                                                 |
+|  A  | complete | 5.1       | window action                   | `Focus`                                                 |
+|  A  | complete | 5.2       | window action                   | `Raise`                                                 |
 |  B  |          | 5.3       | window action                   | `Lower`                                                 |
 |  B  |          | 5.4       | window action                   | `RaiseLower`                                            |
 |  B  |          | 5.5       | window action                   | `UnFocus`                                               |

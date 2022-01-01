@@ -1,10 +1,7 @@
 | Status   | Reference | Category                        | Description                                             | Comment
 | -------- | --------- | ------------------------------- | ------------------------------------------------------- | -------
 | partial  | 1.10.2    | general                         | Support layer-shell 'exclusive' zone                    |
-| partial  | 2.9.3     | mouse                           | `context`                                               |
 |          | 3.5.4     | mouse event                     | `Release`                                               |
-|          | 5.1       | window action                   | `Focus`                                                 |
-|          | 5.2       | window action                   | `Raise`                                                 |
 |          | 6.1.2     | geometry                        | `menu.border.width`                                     |
 |          | 6.1.3     | geometry                        | `menu.separator.width`                                  |
 |          | 6.1.6     | geometry                        | `osd.border.width`                                      |

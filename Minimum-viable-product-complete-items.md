@@ -23,6 +23,7 @@
 | complete | 2.4.6     | theme                           | `<font place="ActiveWindow">`                           |
 | complete | 2.8.3     | keyboard                        | `keybind`                                               |
 | complete | 2.9.2     | mouse                           | `doubleClickTime`                                       |
+| complete | 2.9.3     | mouse                           | `context`                                               |
 | complete | 3.1.1     | keyboard keybind                | `key`                                                   |
 | complete | 3.1.2     | keyboard keybind                | `action.name`                                           |
 | complete | 3.1.3     | keyboard keybind                | `action.menu`                                           |
@@ -44,6 +45,8 @@
 | complete | 4.3       | global action                   | `NextWindow`                                            |
 | complete | 4.12      | global action                   | `Reconfigure`                                           |
 | complete | 4.14      | global action                   | `Exit`                                                  |
+| complete | 5.1       | window action                   | `Focus`                                                 |
+| complete | 5.2       | window action                   | `Raise`                                                 |
 | complete | 5.7       | window action                   | `Iconify`                                               |
 | complete | 5.8       | window action                   | `Close`                                                 |
 | complete | 5.13      | window action                   | `ToggleMaximize`                                        |
