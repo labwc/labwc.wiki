@@ -4,7 +4,6 @@ Instructions on how to compile labwc.
 - [Debian](Build#debian)
 - [Ubuntu](Build#ubuntu)
 
-
 # Arch Linux
 
     sudo pacman -S meson cairo pango libxml2 glib2
