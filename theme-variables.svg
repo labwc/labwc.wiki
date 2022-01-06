@@ -26,8 +26,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.74532773"
-     inkscape:cx="505.81776"
-     inkscape:cy="348.16899"
+     inkscape:cx="497.76761"
+     inkscape:cy="264.9841"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -96,30 +96,29 @@
     <flowRoot
        xml:space="preserve"
        id="flowRoot4649"
-       style="font-style:normal;font-weight:normal;font-size:37.3333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
+       style="font-style:normal;font-weight:normal;font-size:21.3333px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
        transform="matrix(0.26458333,0,0,0.26458333,71.257028,56.194721)"><flowRegion
-         id="flowRegion4651"
-         style="font-size:37.3333px"><rect
+         id="flowRegion4651"><rect
            id="rect4653"
            width="254.88956"
            height="46.62112"
            x="288"
-           y="348.51968"
-           style="font-size:37.3333px" /></flowRegion><flowPara
-         id="flowPara4655">border.width</flowPara></flowRoot>
+           y="348.51968" /></flowRegion><flowPara
+         id="flowPara4655"
+         style="font-size:21.3333px">border.width</flowPara></flowRoot>
     <flowRoot
        xml:space="preserve"
        id="flowRoot4649-36"
-       style="font-style:normal;font-weight:normal;font-size:37.33174368px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26460587,22.084118,-76.859814)"><flowRegion
+       style="font-style:normal;font-weight:normal;font-size:21.3324px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.26458333,0,0,0.26460587,25.826759,-71.368574)"><flowRegion
          id="flowRegion4651-7"><rect
            id="rect4653-5"
-           width="366.23422"
-           height="71.550514"
+           width="180.237"
+           height="29.647175"
            x="288"
            y="348.51968" /></flowRegion><flowPara
          id="flowPara4655-3"
-         style="font-size:37.33174368px">padding.height</flowPara></flowRoot>
+         style="font-size:21.3324px">padding.height</flowPara></flowRoot>
     <rect
        style="fill:none;fill-opacity:1;stroke:#00ff00;stroke-width:0.22576;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect4657"
