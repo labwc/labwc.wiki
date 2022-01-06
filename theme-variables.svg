@@ -26,8 +26,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.74532773"
-     inkscape:cx="521.91806"
-     inkscape:cy="349.51068"
+     inkscape:cx="513.86791"
+     inkscape:cy="348.83983"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -173,13 +173,13 @@
          y="58.46907">title</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.312557"
+       style="font-style:normal;font-weight:normal;font-size:12.7px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.312557"
        x="99.290703"
        y="79.879791"
        id="text3608-3"><tspan
          sodipodi:role="line"
          id="tspan3606-6"
-         style="font-size:5.64444px;stroke-width:0.312557"
+         style="font-size:12.7px;stroke-width:0.312557"
          x="99.290703"
          y="79.879791">padding.height</tspan></text>
   </g>
