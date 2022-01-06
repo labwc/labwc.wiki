@@ -3,7 +3,5 @@
 - [Build](Build)
 - [Install](Install)
 
-![theme-variables](https://raw.githubusercontent.com/wiki/labwc/labwc/theme-variables.svg?sanitize=true)
-
-<img src="https://raw.githubusercontent.com/wiki/labwc/labwc/theme-variables.svg?sanitize=true">
+<img width="400" height="300" src="https://raw.githubusercontent.com/wiki/labwc/labwc/theme-variables.svg?sanitize=true">
 
