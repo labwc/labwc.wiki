@@ -7,7 +7,7 @@ Instructions on how to compile labwc.
 # Arch Linux
 
     sudo pacman -S meson cairo pango libxml2 glib2
-    git clone https://github.com/johanmalm/labwc
+    git clone https://github.com/labwc/labwc
     cd labwc
     meson build
     ninja -C build
@@ -24,7 +24,7 @@ sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
 # If you're on Buster, you'll need to get a later version of meson, wayland,
 # wayland-protocols and possibly others.
 
-git clone https://github.com/johanmalm/labwc
+git clone https://github.com/labwc/labwc
 cd labwc
 meson build
 ninja -C build
