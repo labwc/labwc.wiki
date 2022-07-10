@@ -1,15 +1,15 @@
-<h1>labwc</h1>
+# Build Instructions
 
-# Build and Installation
-
-For OS/distribution package details, see: [![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
-
-Instructions on how to compile labwc.
+[Repology list of packages](https://repology.org/project/labwc/versions)
 
 - [Arch Linux](#arch-linux)
 - [Debian](#debian)
 - [Ubuntu](#ubuntu)
 - [Fedora](#fedora)
+
+This page contains OS/distribution specific instructions for building and
+installation Labwc. It's community-maintained, so feel free to update and
+change as required.
 
 # Arch Linux
 
@@ -53,4 +53,6 @@ ninja -C build
 
 [https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc](https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc)
 
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
 
