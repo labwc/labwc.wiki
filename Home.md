@@ -1,5 +1,56 @@
 <h1>labwc</h1>
 
-- [Build](Build)
-- [Install](Install)
+# Build and Installation
+
+For OS/distribution package details, see: [![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
+
+Instructions on how to compile labwc.
+
+- [Arch Linux](#arch-linux)
+- [Debian](#debian)
+- [Ubuntu](#ubuntu)
+- [Fedora](#fedora)
+
+# Arch Linux
+
+Install [labwc](https://aur.archlinux.org/packages/labwc) or [labwc-git](https://aur.archlinux.org/packages/labwc-git)
+
+Or build with:
+
+    sudo pacman -S meson gcc wlroots wayland-protocols cairo pango libxml2 glib2
+    git clone https://github.com/labwc/labwc
+    cd labwc
+    meson build
+    ninja -C build
+
+# Debian
+
+Install the wlroots dependencies according the [sway wiki](https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation#install-wlroots)
+
+Then, follow these steps:
+
+```
+sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
+
+# If you're on Buster, you'll need to get a later version of meson, wayland,
+# wayland-protocols and possibly others.
+
+git clone https://github.com/labwc/labwc
+cd labwc
+meson build
+ninja -C build
+```
+
+# Fedora
+
+[Fedora](https://src.fedoraproject.org/rpms/labwc)
+
+    sudo dnf install labwc
+
+# Ubuntu
+
+@Sunderland93 maintains this ppa for Ubuntu 22.04
+
+[https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc](https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc)
+
 
