@@ -8,6 +8,7 @@ change as required.
 - [Debian](#debian)
 - [Ubuntu](#ubuntu)
 - [Fedora](#fedora)
+- [Gentoo](#gentoo)
 
 # Arch Linux
 
@@ -44,6 +45,15 @@ ninja -C build
 [Fedora](https://src.fedoraproject.org/rpms/labwc)
 
     sudo dnf install labwc
+
+# Gentoo
+
+@epsilon_0 maintains the `wayland-desktop` overlay which contains the labwc package:
+
+```
+$ eselect enable wayland-desktop
+$ emerge --ask --verbose gui-wm/labwc
+```
 
 # Ubuntu
 
