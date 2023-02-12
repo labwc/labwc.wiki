@@ -51,7 +51,7 @@ ninja -C build
 @epsilon_0 maintains the `wayland-desktop` overlay which contains the labwc package:
 
 ```
-$ eselect enable wayland-desktop
+$ eselect repository enable wayland-desktop
 $ emerge --ask --verbose gui-wm/labwc
 ```
 
