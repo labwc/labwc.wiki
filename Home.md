@@ -9,6 +9,7 @@ change as required.
 - [Ubuntu](#ubuntu)
 - [Fedora](#fedora)
 - [Gentoo](#gentoo)
+- [Void Linux](#void-linux)
 
 # Arch Linux
 
@@ -53,6 +54,14 @@ ninja -C build
 ```
 $ eselect repository enable wayland-desktop
 $ emerge --ask --verbose gui-wm/labwc
+```
+
+# Void Linux
+
+Install [labwc](https://github.com/void-linux/void-packages/tree/master/srcpkgs/labwc):
+
+```
+sudo xbps-install labwc
 ```
 
 # Ubuntu
