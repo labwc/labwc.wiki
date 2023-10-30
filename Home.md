@@ -73,7 +73,9 @@ sudo xbps-install labwc
 
 
 # Venom Linux
+
 install [labwc](https://github.com/venomlinux/ports/tree/repos/main/labwc):
+
 ```
 scratch install labwc
 ```
