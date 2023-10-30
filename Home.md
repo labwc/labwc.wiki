@@ -10,6 +10,7 @@ change as required.
 - [Fedora](#fedora)
 - [Gentoo](#gentoo)
 - [Void Linux](#void-linux)
+- [Venom Linux](#venom-linux)
 
 # Arch Linux
 
@@ -70,6 +71,12 @@ sudo xbps-install labwc
 
 [https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc](https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc)
 
+
+# Venom Linux
+install [labwc](https://github.com/venomlinux/ports/tree/repos/main/labwc):
+```
+sudo/doas scratch install labwc
+```
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
 
