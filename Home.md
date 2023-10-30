@@ -75,7 +75,7 @@ sudo xbps-install labwc
 # Venom Linux
 install [labwc](https://github.com/venomlinux/ports/tree/repos/main/labwc):
 ```
-sudo/doas scratch install labwc
+scratch install labwc
 ```
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
