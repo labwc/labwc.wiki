@@ -33,8 +33,14 @@ Then, follow these steps:
 ```
 sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
 
-# If you're on Buster, you'll need to get a later version of meson, wayland,
-# wayland-protocols and possibly others.
+# If you're on Buster or Bookworm, you'll need to get a later version of meson, wayland,
+# wayland-protocols and possibly others. You can add wayland and wayland-protocols
+# as subprojects by adding wayland.wrap and wayland-protocols.wrap files in the subprojects
+# directory, as described [here](https://github.com/labwc/labwc/issues/1356), in order to have
+# meson fetch relevant sources during configuration.
+
+# On Bookworm, enable the [backports repository](https://backports.debian.org/) and install
+# the libdisplay-info-dev build requirement to build versions 0.7.0 and newer.
 
 git clone https://github.com/labwc/labwc
 cd labwc
