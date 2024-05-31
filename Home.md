@@ -11,6 +11,7 @@ change as required.
 - [Gentoo](#gentoo)
 - [Void Linux](#void-linux)
 - [Venom Linux](#venom-linux)
+- [Solus](#solus)
 
 # Arch Linux
 
@@ -86,5 +87,13 @@ install [labwc](https://github.com/venomlinux/ports/tree/repos/main/labwc):
 scratch install labwc
 ```
 
-[![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
+# Solus
 
+install [labwc](https://github.com/getsolus/packages/tree/main/packages/l/labwc):
+
+```
+sudo eopkg it labwc
+```
+
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
