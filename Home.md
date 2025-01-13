@@ -21,7 +21,7 @@ Install [labwc](https://archlinux.org/packages/extra/x86_64/labwc/):
 sudo pacman -S labwc
 ```
 
-Or build with:
+Alternatively, install [labwc-git](https://aur.archlinux.org/packages/labwc-git) or build with:
 
 ```
 sudo pacman -S meson gcc wlroots wayland-protocols cairo pango libxml2 glib2
@@ -97,7 +97,7 @@ sudo xbps-install labwc
 
 # Ubuntu
 
-@Sunderland93 maintains this ppa for Ubuntu 22.04
+@Sunderland93 maintains this ppa for Ubuntu 22.04:
 
 [https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc](https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc)
 
