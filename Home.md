@@ -33,7 +33,7 @@ meson compile -C build/
 
 # Debian
 
-Install the wlroots dependencies according the [sway wiki](https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation#install-wlroots)
+Install the wlroots dependencies according the [sway wiki](https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation#install-wlroots).
 
 Then, follow these steps:
 
