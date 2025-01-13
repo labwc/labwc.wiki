@@ -15,15 +15,21 @@ change as required.
 
 # Arch Linux
 
-Install [labwc](https://aur.archlinux.org/packages/labwc) or [labwc-git](https://aur.archlinux.org/packages/labwc-git)
+Install [labwc](https://archlinux.org/packages/extra/x86_64/labwc/):
+
+```
+sudo pacman -S labwc
+```
 
 Or build with:
 
-    sudo pacman -S meson gcc wlroots wayland-protocols cairo pango libxml2 glib2
-    git clone https://github.com/labwc/labwc
-    cd labwc
-    meson build
-    ninja -C build
+```
+sudo pacman -S meson gcc wlroots wayland-protocols cairo pango libxml2 glib2
+git clone https://github.com/labwc/labwc
+cd labwc/
+meson setup build/
+meson compile -C build/
+```
 
 # Debian
 
@@ -44,9 +50,9 @@ sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev
 # the libdisplay-info-dev build requirement to build versions 0.7.0 and newer.
 
 git clone https://github.com/labwc/labwc
-cd labwc
-meson build
-ninja -C build
+cd labwc/
+meson setup build/
+meson compile -C build/
 ```
 
 For Raspberry Pi, try this:
@@ -55,30 +61,30 @@ For Raspberry Pi, try this:
 sudo apt install hwdata libgbm-dev libdisplay-info-dev libseat-dev libinput-dev libpango1.0-dev libpangocairo-1.0-0 libcairo2-dev libglib2.0-dev libpixman-1-dev libxkbcommon-dev liblcms2-dev libxcb-xinput-dev libxcb-errors-dev libxcb-render-util0-dev libxcb-present-dev libxcb-res0-dev libxcb-dri3-dev libxcb-ewmh-dev libxcb-icccm4-dev libxcb-composite0-dev cmake libxml2-dev libliftoff-dev
 
 git clone https://github.com/labwc/labwc
-cd labwc
+cd labwc/
 git clone https://gitlab.freedesktop.org/mesa/drm.git subprojects/libdrm
 git clone https://gitlab.freedesktop.org/vyivel/libsfdo.git subprojects/libsfdo
 git clone https://gitlab.freedesktop.org/wayland/wayland.git subprojects/wayland
 git clone https://gitlab.freedesktop.org/wayland/wayland-protocols.git subprojects/wayland-protocols
-meson setup build
-meson compile -C build
-./build/labwc
+meson setup build/
+meson compile -C build/
 ```
-
 
 # Fedora
 
-[Fedora](https://src.fedoraproject.org/rpms/labwc)
+Install [labwc](https://src.fedoraproject.org/rpms/labwc):
 
-    sudo dnf install labwc
+```
+sudo dnf install labwc
+```
 
 # Gentoo
 
 @epsilon_0 maintains the `wayland-desktop` overlay which contains the labwc package:
 
 ```
-$ eselect repository enable wayland-desktop
-$ emerge --ask --verbose gui-wm/labwc
+sudo eselect repository enable wayland-desktop
+sudo emerge --ask --verbose gui-wm/labwc
 ```
 
 # Void Linux
@@ -95,22 +101,20 @@ sudo xbps-install labwc
 
 [https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc](https://launchpad.net/~samoilov-lex/+archive/ubuntu/labwc)
 
-
 # Venom Linux
 
-install [labwc](https://github.com/venomlinux/ports/tree/repos/main/labwc):
+Install [labwc](https://github.com/venomlinux/ports/tree/repos/main/labwc):
 
 ```
-scratch install labwc
+sudo scratch install labwc
 ```
 
 # Solus
 
-install [labwc](https://github.com/getsolus/packages/tree/main/packages/l/labwc):
+Install [labwc](https://github.com/getsolus/packages/tree/main/packages/l/labwc):
 
 ```
 sudo eopkg it labwc
 ```
-
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
