@@ -6,12 +6,12 @@ change as required.
 
 - [Arch Linux](#arch-linux)
 - [Debian](#debian)
-- [Ubuntu](#ubuntu)
 - [Fedora](#fedora)
 - [Gentoo](#gentoo)
-- [Void Linux](#void-linux)
-- [Venom Linux](#venom-linux)
 - [Solus](#solus)
+- [Ubuntu](#ubuntu)
+- [Venom Linux](#venom-linux)
+- [Void Linux](#void-linux)
 
 # Arch Linux
 
@@ -87,12 +87,12 @@ sudo eselect repository enable wayland-desktop
 sudo emerge --ask --verbose gui-wm/labwc
 ```
 
-# Void Linux
+# Solus
 
-Install [labwc](https://github.com/void-linux/void-packages/tree/master/srcpkgs/labwc):
+Install [labwc](https://github.com/getsolus/packages/tree/main/packages/l/labwc):
 
 ```
-sudo xbps-install labwc
+sudo eopkg it labwc
 ```
 
 # Ubuntu
@@ -109,12 +109,12 @@ Install [labwc](https://github.com/venomlinux/ports/tree/repos/main/labwc):
 sudo scratch install labwc
 ```
 
-# Solus
+# Void Linux
 
-Install [labwc](https://github.com/getsolus/packages/tree/main/packages/l/labwc):
+Install [labwc](https://github.com/void-linux/void-packages/tree/master/srcpkgs/labwc):
 
 ```
-sudo eopkg it labwc
+sudo xbps-install labwc
 ```
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/labwc.svg)](https://repology.org/project/labwc/versions)
