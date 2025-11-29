@@ -80,10 +80,9 @@ sudo dnf install labwc
 
 # Gentoo
 
-@epsilon_0 maintains the `wayland-desktop` overlay which contains the labwc package:
+Install [labwc](https://packages.gentoo.org/packages/gui-wm/labwc):
 
 ```
-sudo eselect repository enable wayland-desktop
 sudo emerge --ask --verbose gui-wm/labwc
 ```
 
