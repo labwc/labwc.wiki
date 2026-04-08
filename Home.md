@@ -2,7 +2,7 @@ This page contains OS/distribution specific instructions for building and
 installation Labwc.  It is community-maintained, so feel free to update and
 change as required.
 
-[Repology list of maintained packages](https://repology.org/project/labwc/versions)
+- [Repology list of maintained packages](https://repology.org/project/labwc/versions)
 
 - [Arch Linux](#arch-linux)
 - [Debian](#debian)
