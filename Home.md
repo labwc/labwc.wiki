@@ -38,7 +38,9 @@ Install the wlroots dependencies according the [sway wiki](https://github.com/sw
 Then, follow these steps:
 
 ```
-sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev libdrm-dev hwdata
+sudo apt install libcairo2-dev libpango1.0-dev libxml2-dev libglib2.0-dev libdrm-dev
+
+# The hwdata package is needed for wlroots' drm backend.
 
 # If you're on Buster or Bookworm, you'll need to get a later version of meson, wayland,
 # wayland-protocols and possibly others. You can add wayland and wayland-protocols
